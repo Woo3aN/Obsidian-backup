@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "数据结构/数据结构.md",
+                "file": "离散数学/离散数学.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "数据结构"
+              "title": "离散数学"
             }
           }
         ]
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "数据结构/数据结构.md",
+                "file": "离散数学/离散数学.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -233,8 +233,11 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "038c0296299b0cb0",
+  "active": "a15f918d61259d52",
   "lastOpenFiles": [
+    "具身智能/Zotero Notes/Fine-Tuning Vision-Language-Action Models - Optimizing Speed and Success.md",
+    "电力电子技术/电力电子技术.md",
+    "数据结构/数据结构.md",
     "数据结构/imgs/ch9-2-2-B树分裂.png",
     "数据结构/imgs/ch9-2-2-B树查找.png",
     "数据结构/imgs/ch9-2-2-B加树.png",
@@ -247,8 +250,6 @@
     "信号与系统/imgs/ch7-7.2-单位样值序列.png",
     "信号与系统/imgs/ch7-7.2-尺度变换x(2n)与x(n除2).png",
     "信号与系统/imgs/ch3-频率响应-理想带阻滤波器.jpg",
-    "信号与系统/imgs/ch3-频率响应-理想带通滤波器.jpg",
-    "电力电子技术/电力电子技术.md",
     "file:C:/Users/24431/Downloads/数据结构录音稿_图的存储与遍历_口语整理版.md",
     "面向对象程序设计/C++相关代码.md",
     "人工智能引论/人工智能引论.md",
@@ -262,12 +263,10 @@
     "数字图像处理/数字图像处理.md",
     "面向对象程序设计/面向对象程序设计.md",
     "数据结构与算法/数据结构与算法.md",
-    "数据结构/数据结构.md",
     "具身智能/Zotero Notes/GR00T N1 - An Open Foundation Model for Generalist Humanoid Robots.md",
     "具身智能/Zotero Notes/SmolVLA - A Vision-Language-Action Model for Affordable and Efficient Robotics.md",
     "具身智能/Zotero Notes/imgs/gr00t-n1",
     "具身智能/Zotero Notes/RT-2 - Vision-Language-Action Models Transfer Web Knowledge to Robotic Control.md",
-    "具身智能/Zotero Notes/Fine-Tuning Vision-Language-Action Models - Optimizing Speed and Success.md",
     "具身智能/Zotero Notes/imgs/smolvla",
     "具身智能/Zotero Notes/OpenVLA - An Open-Source Vision-Language-Action Model.md",
     "具身智能/Zotero Notes/Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware.md",
