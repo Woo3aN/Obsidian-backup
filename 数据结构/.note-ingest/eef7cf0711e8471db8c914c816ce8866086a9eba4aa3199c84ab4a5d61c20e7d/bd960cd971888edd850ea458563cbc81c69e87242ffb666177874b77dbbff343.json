@@ -1,0 +1,784 @@
+{
+  "schema": 1,
+  "target": "数据结构.md",
+  "note_sha256": "76a8f88fd89fcb910255835769907a94dd3f6f3281494172779fac6014199477",
+  "sources": [
+    {
+      "name": "第9章 查找.pdf",
+      "sha256": "62e5f57e66eac22b783afe3b22762dccc11951efa326e7f9b7ff075c06206966",
+      "locations": [
+        "p.1",
+        "p.2",
+        "p.3",
+        "p.4",
+        "p.5",
+        "p.6",
+        "p.7",
+        "p.8",
+        "p.9",
+        "p.10",
+        "p.11",
+        "p.12",
+        "p.13",
+        "p.14",
+        "p.15",
+        "p.16",
+        "p.17",
+        "p.18",
+        "p.19",
+        "p.20",
+        "p.21",
+        "p.22",
+        "p.23",
+        "p.24",
+        "p.25",
+        "p.26",
+        "p.27",
+        "p.28",
+        "p.29",
+        "p.30",
+        "p.31",
+        "p.32",
+        "p.33",
+        "p.34",
+        "p.35",
+        "p.36",
+        "p.37",
+        "p.38",
+        "p.39",
+        "p.40",
+        "p.41",
+        "p.42",
+        "p.43",
+        "p.44",
+        "p.45",
+        "p.46",
+        "p.47",
+        "p.48",
+        "p.49",
+        "p.50",
+        "p.51",
+        "p.52",
+        "p.53",
+        "p.54",
+        "p.55",
+        "p.56",
+        "p.57",
+        "p.58",
+        "p.59",
+        "p.60",
+        "p.61",
+        "p.62",
+        "p.63",
+        "p.64",
+        "p.65",
+        "p.66",
+        "p.67",
+        "p.68",
+        "p.69",
+        "p.70",
+        "p.71",
+        "p.72",
+        "p.73",
+        "p.74",
+        "p.75",
+        "p.76",
+        "p.77",
+        "p.78",
+        "p.79",
+        "p.80",
+        "p.81",
+        "p.82",
+        "p.83",
+        "p.84",
+        "p.85",
+        "p.86",
+        "p.87",
+        "p.88",
+        "p.89",
+        "p.90",
+        "p.91",
+        "p.92",
+        "p.93",
+        "p.94",
+        "p.95",
+        "p.96",
+        "p.97",
+        "p.98",
+        "p.99",
+        "p.100",
+        "p.101",
+        "p.102",
+        "p.103",
+        "p.104",
+        "p.105",
+        "p.106",
+        "p.107",
+        "p.108",
+        "p.109",
+        "p.110",
+        "p.111",
+        "p.112",
+        "p.113",
+        "p.114",
+        "p.115",
+        "p.116",
+        "p.117",
+        "p.118",
+        "p.119",
+        "p.120",
+        "p.121",
+        "p.122",
+        "p.123",
+        "p.124",
+        "p.125",
+        "p.126",
+        "p.127",
+        "p.128",
+        "p.129",
+        "p.130",
+        "p.131"
+      ]
+    }
+  ],
+  "points": [
+    {
+      "topic": "封面",
+      "refs": [
+        "S1.1"
+      ],
+      "status": "ignored"
+    },
+    {
+      "topic": "静态和动态查找",
+      "refs": [
+        "S1.2",
+        "S1.3",
+        "S1.4"
+      ],
+      "status": "existing",
+      "section": "### 9.1 静态查找表",
+      "line_sha256": "1ea3d5b629ceb668e90976f74f50671df3e8b5a51be69b1640d0f8bb57e14c80"
+    },
+    {
+      "topic": "比较与平均查找长度",
+      "refs": [
+        "S1.5",
+        "S1.6",
+        "S1.7",
+        "S1.8"
+      ],
+      "status": "existing",
+      "section": "### 9.1 静态查找表",
+      "line_sha256": "6e9eaf5edaa8de52a5d713f8d3cdf15ede4998152345631256080f0436e4a653"
+    },
+    {
+      "topic": "哨兵顺序查找",
+      "refs": [
+        "S1.9",
+        "S1.10"
+      ],
+      "status": "existing",
+      "section": "#### 9.1.1 顺序表的查找",
+      "line_sha256": "13b5008614a1ea4d588982fa654791b0b1c9dad6f51768a4f63a49f0c2707aae"
+    },
+    {
+      "topic": "顺序查找长度",
+      "refs": [
+        "S1.11"
+      ],
+      "status": "existing",
+      "section": "#### 9.1.1 顺序表的查找",
+      "line_sha256": "b20c248f5e1878b25e111273f5262714506a8803bf5dc1b1274a68f5133d3502"
+    },
+    {
+      "topic": "折半查找的边界",
+      "refs": [
+        "S1.12",
+        "S1.13",
+        "S1.14",
+        "S1.15",
+        "S1.16"
+      ],
+      "status": "existing",
+      "section": "#### 9.1.2 折半查找",
+      "line_sha256": "64a593576e0771c058ae5b5d63041f5c695ff76bc07b6e5cc96c2a4730e2e93a"
+    },
+    {
+      "topic": "折半查找复杂度",
+      "refs": [
+        "S1.17",
+        "S1.18"
+      ],
+      "status": "existing",
+      "section": "#### 9.1.2 折半查找",
+      "line_sha256": "bb62384967e908b54f0df2feb24ce20e5937c2ac1119480afbdce41bf206eb07"
+    },
+    {
+      "topic": "静态最优查找树",
+      "refs": [
+        "S1.19",
+        "S1.20",
+        "S1.21"
+      ],
+      "status": "existing",
+      "section": "#### 9.1.3 静态树表的查找",
+      "line_sha256": "2d1e0bf9e540f61459fed3d4fb4144df2daf64cb0154d34e3783553d4181646c"
+    },
+    {
+      "topic": "次优选根与前缀和",
+      "refs": [
+        "S1.22",
+        "S1.23"
+      ],
+      "status": "existing",
+      "section": "#### 9.1.3 静态树表的查找",
+      "line_sha256": "bb98906bca3a693552447d7938ab2bdea40d2fca71dd8962f80ee01522a05a8e"
+    },
+    {
+      "topic": "带权构造练习",
+      "refs": [
+        "S1.24",
+        "S1.25",
+        "S1.26"
+      ],
+      "status": "existing",
+      "section": "#### 9.1.3 静态树表的查找",
+      "line_sha256": "8f0c0c8a156aa885338f7195d3e7acee6d87a8c19297bff05fdd699adaa7e2c0"
+    },
+    {
+      "topic": "分块索引定位",
+      "refs": [
+        "S1.27",
+        "S1.28"
+      ],
+      "status": "existing",
+      "section": "#### 9.1.4 索引顺序表的查找",
+      "line_sha256": "44dd863a55c67e1943bfa4450066cfad77001ae6b0243960c66c4dfe115a059b"
+    },
+    {
+      "topic": "分块平均查找长度",
+      "refs": [
+        "S1.29"
+      ],
+      "status": "existing",
+      "section": "#### 9.1.4 索引顺序表的查找",
+      "line_sha256": "6b4e7e2a0e4cfd4fc4e97cca3cc2cdd990ba0be39ea3b17ea5b2adae817384db"
+    },
+    {
+      "topic": "二叉排序树的次序",
+      "refs": [
+        "S1.30",
+        "S1.31",
+        "S1.32"
+      ],
+      "status": "existing",
+      "section": "#### 9.2.1 二叉排序树和平衡二叉树",
+      "line_sha256": "84148ae2aacb20d2f87f559534caef774f8f9e7473b99870dc9707e49de64213"
+    },
+    {
+      "topic": "BST 搜索路径",
+      "refs": [
+        "S1.33",
+        "S1.34",
+        "S1.35"
+      ],
+      "status": "existing",
+      "section": "#### 9.2.1 二叉排序树和平衡二叉树",
+      "line_sha256": "4c0aa373aaa637fb5fa60ccbd2079edaa776c4a6bb95782c5c440c927ddb89cf"
+    },
+    {
+      "topic": "BST 插入与判重",
+      "refs": [
+        "S1.36",
+        "S1.37",
+        "S1.38",
+        "S1.39"
+      ],
+      "status": "existing",
+      "section": "#### 9.2.1 二叉排序树和平衡二叉树",
+      "line_sha256": "71190a94be336685b5d02445f13474e82d3270cd32e27d6085d279d07c523bef"
+    },
+    {
+      "topic": "BST 删除分类",
+      "refs": [
+        "S1.40",
+        "S1.41",
+        "S1.42",
+        "S1.43"
+      ],
+      "status": "existing",
+      "section": "#### 9.2.1 二叉排序树和平衡二叉树",
+      "line_sha256": "7a98881baad6db6901b097c06d8359b474cb6d83f0b7a37e18761de683f54c21"
+    },
+    {
+      "topic": "前驱与后继替换",
+      "refs": [
+        "S1.44",
+        "S1.45",
+        "S1.46",
+        "S1.47",
+        "S1.48"
+      ],
+      "status": "existing",
+      "section": "#### 9.2.1 二叉排序树和平衡二叉树",
+      "line_sha256": "12f0fc9f23e23ccc6932da26f6fb5c77584672e1fa506f7762e3cccc9f56001f"
+    },
+    {
+      "topic": "查找代价与树形",
+      "refs": [
+        "S1.49"
+      ],
+      "status": "existing",
+      "section": "#### 9.2.1 二叉排序树和平衡二叉树",
+      "line_sha256": "143d7c6c6ff9a6dd0df50d53e71903923422262e638acf5b87ab7e7b0418ce63"
+    },
+    {
+      "topic": "AVL 平衡条件",
+      "refs": [
+        "S1.50",
+        "S1.51",
+        "S1.52",
+        "S1.53"
+      ],
+      "status": "existing",
+      "section": "#### 9.2.1 二叉排序树和平衡二叉树",
+      "line_sha256": "3d4bdf4e94c76061ced07e57d3aa7e84eb2a83b99920c73741f91bee5400fb1b"
+    },
+    {
+      "topic": "LL 右旋",
+      "refs": [
+        "S1.54",
+        "S1.55",
+        "S1.56",
+        "S1.57"
+      ],
+      "status": "existing",
+      "section": "##### 平衡化旋转：LL / RR / LR / RL",
+      "line_sha256": "51b832d1871cc64e6fe5d2c97acbf0cf8de343d5dff88e8784c28340fab98798"
+    },
+    {
+      "topic": "RR 左旋",
+      "refs": [
+        "S1.58"
+      ],
+      "status": "existing",
+      "section": "##### 平衡化旋转：LL / RR / LR / RL",
+      "line_sha256": "4b0f3d50d95e6ad849a57c6e09c0c0ad587e3be84bb3a1e86222662e29fbb1ec"
+    },
+    {
+      "topic": "双旋调整",
+      "refs": [
+        "S1.59",
+        "S1.60",
+        "S1.61",
+        "S1.62",
+        "S1.63",
+        "S1.64",
+        "S1.65"
+      ],
+      "status": "existing",
+      "section": "##### 平衡化旋转：LL / RR / LR / RL",
+      "line_sha256": "489d0dea46ec32a49fd67a8f21138f5cbff6bfccb36872354b26a70adafb7c46"
+    },
+    {
+      "topic": "AVL 插入平衡判断",
+      "refs": [
+        "S1.66",
+        "S1.67",
+        "S1.68"
+      ],
+      "status": "existing",
+      "section": "##### 平衡化旋转：LL / RR / LR / RL",
+      "line_sha256": "05f2eeedef99cc868bbd91d71cd52999256e38d4383019bc0ebd5e91d0107f27"
+    },
+    {
+      "topic": "AVL 查找复杂度",
+      "refs": [
+        "S1.70"
+      ],
+      "status": "existing",
+      "section": "##### 平衡化旋转：LL / RR / LR / RL",
+      "line_sha256": "e3dd6197e0b56c2427b860fbb5bf8a3f3743fa831d4fa05c42a679e42c870c77"
+    },
+    {
+      "topic": "顺序索引表",
+      "refs": [
+        "S1.71",
+        "S1.72"
+      ],
+      "status": "existing",
+      "section": "#### 9.1.4 索引顺序表的查找",
+      "line_sha256": "c2858f67aa47674493e293974dadd9f2116b743ae33be228f9a3de70443188fd"
+    },
+    {
+      "topic": "RL 旋转的局部根",
+      "refs": [
+        "S1.69"
+      ],
+      "status": "included",
+      "section": "##### 平衡化旋转：LL / RR / LR / RL",
+      "line_sha256": "ffea11e8187d44164b98d22de79a29bf629ab0ee0113f619f42bd5e7aec1432c"
+    },
+    {
+      "topic": "多路索引与磁盘访问",
+      "refs": [
+        "S1.73"
+      ],
+      "status": "included",
+      "section": "#### 9.2.2 B-树和 B+树（树形索引表）",
+      "line_sha256": "ecfee848b68b65c506b7d92a44e8888cd8c5c53865d793f173da725d9be6b216"
+    },
+    {
+      "topic": "B 树关键字上下限",
+      "refs": [
+        "S1.74",
+        "S1.75"
+      ],
+      "status": "included",
+      "section": "##### B-树的定义与查找",
+      "line_sha256": "a333164acc4351b4c63e14fb81b8a8b31309dc8ae51756ac32581ce602edd813"
+    },
+    {
+      "topic": "四阶树查找路径",
+      "refs": [
+        "S1.76"
+      ],
+      "status": "included",
+      "section": "##### B-树的定义与查找",
+      "line_sha256": "80b149bb8ab147284bb68a24e92ff85775cf6af09dedf6fc15e7dc0887853c3d"
+    },
+    {
+      "topic": "B 树失败位置",
+      "refs": [
+        "S1.77",
+        "S1.78"
+      ],
+      "status": "included",
+      "section": "##### B-树的定义与查找",
+      "line_sha256": "c0e5d213d1d539d01eded114170dbba1176a96a91bd8d8fb269d393934c61a21"
+    },
+    {
+      "topic": "外部叶子与层数",
+      "refs": [
+        "S1.79",
+        "S1.80",
+        "S1.81"
+      ],
+      "status": "included",
+      "section": "##### B-树的定义与查找",
+      "line_sha256": "dc64f2a2a01964d54a3f63b99dab774ddf788240c3c5ce8b50dd4d77a1e347cd"
+    },
+    {
+      "topic": "分裂时中间键位置",
+      "refs": [
+        "S1.82",
+        "S1.83",
+        "S1.84",
+        "S1.85"
+      ],
+      "status": "included",
+      "section": "##### B-树的插入与删除",
+      "line_sha256": "1ff47d95fbd7b32bd4d395c73a9d9553e4a199927ed12abb3c1994a10505bcaf"
+    },
+    {
+      "topic": "连续分裂例题",
+      "refs": [
+        "S1.83",
+        "S1.84"
+      ],
+      "status": "included",
+      "section": "##### B-树的插入与删除",
+      "line_sha256": "de4430bae3bcfcfb64816fb7ccc20c251ad918e9ee37b1779cbeb618bf7d6258"
+    },
+    {
+      "topic": "插入与向上传递",
+      "refs": [
+        "S1.86",
+        "S1.87",
+        "S1.88"
+      ],
+      "status": "included",
+      "section": "##### B-树的插入与删除",
+      "line_sha256": "56261f7eeb1e9429846f088aa818d9da77c3fcd2d8a6e55d6f8f0d6764147ddf"
+    },
+    {
+      "topic": "直接删除",
+      "refs": [
+        "S1.89"
+      ],
+      "status": "included",
+      "section": "##### B-树的插入与删除",
+      "line_sha256": "98397d99969be2d91f00e20b93ca2e0a3d58666fe1abad8dddb60c4ac1c22b6d"
+    },
+    {
+      "topic": "向兄弟借键",
+      "refs": [
+        "S1.90"
+      ],
+      "status": "included",
+      "section": "##### B-树的插入与删除",
+      "line_sha256": "2933549cf6d87a77ed35550509930cf7685bd886598b95c0a3cad89eb1d5d684"
+    },
+    {
+      "topic": "下溢合并",
+      "refs": [
+        "S1.91"
+      ],
+      "status": "included",
+      "section": "##### B-树的插入与删除",
+      "line_sha256": "4b14b91f69aae02990ccf2e60f65feb586e92ae650171831b9decbbfa13735be"
+    },
+    {
+      "topic": "B+树的叶链",
+      "refs": [
+        "S1.92",
+        "S1.93"
+      ],
+      "status": "included",
+      "section": "##### B+树",
+      "line_sha256": "b52c80499178b1cce49e7fe361e3a709d072ce98b0eb8815f460393337b16555"
+    },
+    {
+      "topic": "B+树更新",
+      "refs": [
+        "S1.94"
+      ],
+      "status": "included",
+      "section": "##### B+树",
+      "line_sha256": "3de922cf8e9f745f368c3cc09b489ad73793cdc71d3c8fd9df7a10a357f7a326"
+    },
+    {
+      "topic": "键树与结束符",
+      "refs": [
+        "S1.95",
+        "S1.96"
+      ],
+      "status": "included",
+      "section": "#### 9.2.3 键树（课件 p.95 标注不考）",
+      "line_sha256": "0e053d5af410a01a740e89a8e1927bd40ae6897dc5168b7987d6d20dd5b550b7"
+    },
+    {
+      "topic": "双链树",
+      "refs": [
+        "S1.97",
+        "S1.98",
+        "S1.99",
+        "S1.100"
+      ],
+      "status": "included",
+      "section": "#### 9.2.3 键树（课件 p.95 标注不考）",
+      "line_sha256": "26f3fb85b86fe1a4dc9676dd32e835efdd58189d1fbc522af3ff62b17a01975f"
+    },
+    {
+      "topic": "Trie 树",
+      "refs": [
+        "S1.101",
+        "S1.102",
+        "S1.103"
+      ],
+      "status": "included",
+      "section": "#### 9.2.3 键树（课件 p.95 标注不考）",
+      "line_sha256": "7c232f48148182c47df20c1db50591281d65470215b9308a2e15a7ef266a87cf"
+    },
+    {
+      "topic": "哈希地址",
+      "refs": [
+        "S1.104",
+        "S1.105"
+      ],
+      "status": "included",
+      "section": "#### 9.3.1 基本概念",
+      "line_sha256": "a2d29867e677d17791d32b93f25dc806fd1d8c4584d6c63a4d0fc091adf045ca"
+    },
+    {
+      "topic": "同义词",
+      "refs": [
+        "S1.106"
+      ],
+      "status": "included",
+      "section": "#### 9.3.1 基本概念",
+      "line_sha256": "13ee38df519d2c0fd3c390674d464ef78694397c94621df961c2224f6d906c45"
+    },
+    {
+      "topic": "直接定址与数字分析",
+      "refs": [
+        "S1.107",
+        "S1.108",
+        "S1.109"
+      ],
+      "status": "included",
+      "section": "#### 9.3.2 哈希函数的构造",
+      "line_sha256": "2429cfd35d97295dc9b516c685da5b0bc3c0490681cedb80d1e85b225535ff08"
+    },
+    {
+      "topic": "平方取中",
+      "refs": [
+        "S1.110"
+      ],
+      "status": "included",
+      "section": "#### 9.3.2 哈希函数的构造",
+      "line_sha256": "6b9efdbd456392d66b102cd25ee63981e74103a58ee47bb8037d60322967ffd6"
+    },
+    {
+      "topic": "折叠法",
+      "refs": [
+        "S1.110",
+        "S1.111"
+      ],
+      "status": "included",
+      "section": "#### 9.3.2 哈希函数的构造",
+      "line_sha256": "59219d81f9c541075755a829ad59aca7dbdbf13a51305a23460286b284099e92"
+    },
+    {
+      "topic": "除留余数",
+      "refs": [
+        "S1.112"
+      ],
+      "status": "included",
+      "section": "#### 9.3.2 哈希函数的构造",
+      "line_sha256": "786f877cfebfa635e8bfc44484cec1fdf9d0dfb911fb6340859b6e7802164246"
+    },
+    {
+      "topic": "随机函数可复现",
+      "refs": [
+        "S1.113"
+      ],
+      "status": "included",
+      "section": "#### 9.3.2 哈希函数的构造",
+      "line_sha256": "a57198419f08199a08842245b24b5916d33b03e504465d9ddd569e55806c24b3"
+    },
+    {
+      "topic": "开放定址",
+      "refs": [
+        "S1.114",
+        "S1.115"
+      ],
+      "status": "included",
+      "section": "##### 开放定址法",
+      "line_sha256": "475bbac81a7dca9c4605ce9059b587d3f7b890b4d5bd7b2fe7f5ef628d727343"
+    },
+    {
+      "topic": "线性和二次探测",
+      "refs": [
+        "S1.116",
+        "S1.117"
+      ],
+      "status": "included",
+      "section": "##### 开放定址法",
+      "line_sha256": "0e235eb05288bb6644d126a34dcd2dbfd3ab45e4b731cb3fbcc358ed649d7c2f"
+    },
+    {
+      "topic": "伪随机探测",
+      "refs": [
+        "S1.118"
+      ],
+      "status": "included",
+      "section": "##### 开放定址法",
+      "line_sha256": "fdae7b5f3d65275653699ccab0e01aad67d7dd77a2cae8b6face526eb6a14763"
+    },
+    {
+      "topic": "再哈希",
+      "refs": [
+        "S1.119"
+      ],
+      "status": "included",
+      "section": "##### 再哈希法、链地址法与公共溢出区",
+      "line_sha256": "32ddccfe43e0ee1e60fce7f883f754178e79594249893dedfc2952556fc6943f"
+    },
+    {
+      "topic": "链地址法",
+      "refs": [
+        "S1.120",
+        "S1.121"
+      ],
+      "status": "included",
+      "section": "##### 再哈希法、链地址法与公共溢出区",
+      "line_sha256": "31cd8c3f8b4834938b50c5cf30f03e25adec8dc81634a0d44c0ba2c5362d4645"
+    },
+    {
+      "topic": "公共溢出区",
+      "refs": [
+        "S1.122"
+      ],
+      "status": "included",
+      "section": "##### 再哈希法、链地址法与公共溢出区",
+      "line_sha256": "8453f418f0c536d81c594c311744188c2afe11db5ca304ce1a59d07042ebfe55"
+    },
+    {
+      "topic": "哈希查找",
+      "refs": [
+        "S1.123",
+        "S1.124",
+        "S1.125"
+      ],
+      "status": "included",
+      "section": "##### 查找、插入和删除",
+      "line_sha256": "07c500f7a22be2c9041683d20925c1ac220c943ba8b2b344270d8f1bce238bea"
+    },
+    {
+      "topic": "哈希插入",
+      "refs": [
+        "S1.126"
+      ],
+      "status": "included",
+      "section": "##### 查找、插入和删除",
+      "line_sha256": "d279dd4ea069d2f1986428d08bd5c984dfc0046a0ef287fb0acb62ee9731a670"
+    },
+    {
+      "topic": "成功与失败的路径",
+      "refs": [
+        "S1.127"
+      ],
+      "status": "included",
+      "section": "##### 给定散列表，手算 ASL",
+      "line_sha256": "4bf427c940c38bc636273c1c7d14e7888acea350cf4fe60005aa80ff70486113"
+    },
+    {
+      "topic": "装填因子",
+      "refs": [
+        "S1.128"
+      ],
+      "status": "included",
+      "section": "##### 装填因子与平均查找长度",
+      "line_sha256": "cc7153bdf2e18fd8c59769a09d813c6d398d092e8a9daa5efc59e626474096a3"
+    },
+    {
+      "topic": "ASL 近似式",
+      "refs": [
+        "S1.129"
+      ],
+      "status": "included",
+      "section": "##### 装填因子与平均查找长度",
+      "line_sha256": "ddba01cd6e4ded396e0e0df7ea6d6fa1390264f887be3580406c228f43f21c14"
+    },
+    {
+      "topic": "删除标志",
+      "refs": [
+        "S1.130"
+      ],
+      "status": "included",
+      "section": "##### 查找、插入和删除",
+      "line_sha256": "4cf2076197e6d804ee0c5356e1cc0edc8592437f3b32206086d071de94d51799"
+    },
+    {
+      "topic": "完美哈希",
+      "refs": [
+        "S1.130"
+      ],
+      "status": "included",
+      "section": "##### 装填因子与平均查找长度",
+      "line_sha256": "ba6755cbe9e3faa8a49656f87abda5660ff5580eaaac1569e544576dc5f102c2"
+    },
+    {
+      "topic": "结束页",
+      "refs": [
+        "S1.131"
+      ],
+      "status": "ignored"
+    }
+  ],
+  "id": "bd960cd971888edd850ea458563cbc81c69e87242ffb666177874b77dbbff343",
+  "recorded_at": "2026-12-16T00:49:49.191940+00:00",
+  "version": "1.3.0"
+}
