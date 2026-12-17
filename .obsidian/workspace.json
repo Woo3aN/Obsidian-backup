@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "离散数学/离散数学.md",
+                "file": "数据结构/数据结构.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "离散数学"
+              "title": "数据结构"
             }
           }
         ]
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "离散数学/离散数学.md",
+                "file": "数据结构/数据结构.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -235,6 +235,7 @@
   },
   "active": "a15f918d61259d52",
   "lastOpenFiles": [
+    "离散数学/离散数学.md",
     "具身智能/Zotero Notes/Fine-Tuning Vision-Language-Action Models - Optimizing Speed and Success.md",
     "电力电子技术/电力电子技术.md",
     "数据结构/数据结构.md",
@@ -253,7 +254,6 @@
     "file:C:/Users/24431/Downloads/数据结构录音稿_图的存储与遍历_口语整理版.md",
     "面向对象程序设计/C++相关代码.md",
     "人工智能引论/人工智能引论.md",
-    "离散数学/离散数学.md",
     "file:C:/Users/24431/AppData/Local/Temp/Rar$DIa4232.36550.rartemp/README.md",
     "大学物理（下）/大学物理（下）.md",
     "大学物理（下）/大学物理B（下）期中突击清单.md",
