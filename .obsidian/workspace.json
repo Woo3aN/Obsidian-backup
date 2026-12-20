@@ -35,7 +35,8 @@
               "title": "计算机科学与技术导论作业讲评"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -172,7 +173,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "计算机科学与技术导论/计算机科学与技术导论 一天突击清单.md",
+                "file": "file:C:/Users/24431/Downloads/计算机科学与技术导论作业讲评.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -247,10 +248,10 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "03aa4b4b5dbc7355",
+  "active": "5f5729255de067e6",
   "lastOpenFiles": [
-    "file:C:/Users/24431/Downloads/计算机科学与技术导论作业讲评.md",
     "计算机科学与技术导论/计算机科学与技术导论 一天突击清单.md",
+    "file:C:/Users/24431/Downloads/计算机科学与技术导论作业讲评.md",
     "计算机科学与技术导论/计算机科学与技术导论.md",
     "计算机科学与技术导论/计算机科学与技术导论 模拟卷A修订版答案与评分.md",
     "计算机科学与技术导论/计算机科学与技术导论 模拟卷A修订版.md",
