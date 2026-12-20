@@ -1,7 +1,7 @@
 ---
 title: 数据结构 上机考两天突击清单
 date: 2026-12-18
-updated: 2026-12-19
+updated: 2026-12-20
 tags:
 - 数据结构
 - 上机考试
@@ -46,7 +46,7 @@ tags:
 
 ## 01 起手程序和输出
 
-按严蔚敏《数据结构》（C 语言版）的存储结构来练，保留实验题的输入输出和判题约定。用 C++ 编译，主体保留数组、结构体和指针。输出参数用引用，普通排序用 sort。折叠区是可选的 STL 写法，题目指定存储结构或算法时以题面为准。01 可直接运行。其余函数放在 01 的 main 前，按题替换主函数。10 的判完全树要带上 09 的 BiTree，14、15 复用 12 的邻接表。
+按严蔚敏《数据结构》（C 语言版）的存储结构来练，保留实验题的输入输出和判题约定。用 C++ 编译，主体保留数组、结构体和指针。输出参数用引用，普通排序用 sort。正文和折叠区提供不同写法，题目指定存储结构或算法时以题面为准。01 和 09 可直接运行。其余函数放在 01 的 main 前，按题替换主函数。10 的判完全树要带上 09 的 BiTree，14、15 复用 12 正文的 Arc 邻接表。
 
 **引用怎么用**　函数要改调用者的变量时，形参写 `int &k`，调用只传 `k`。只读结构体用 `const Student &a`，省去整条记录的复制。链表和树仍用指针表示结点关系。
 
@@ -54,9 +54,14 @@ tags:
 
 ```cpp
 #include <iostream>
-#include <cstdio>
-#include <cstdlib>
-#include <cstring>
+#include <iomanip>
+#include <string>
+#include <sstream>
+#include <limits>
+#include <cstdlib>    // abs
+#include <vector>
+#include <stack>
+#include <queue>
 #include <algorithm>
 using namespace std;
 
@@ -79,10 +84,20 @@ int main(void)
 }
 ```
 
-- 读到 -1 停用 `while (cin >> x && x!=-1)`。含空格的整行用 `fgets(s,sizeof s,stdin)`，再做 `s[strcspn(s,"\r\n")]=0`。若前面刚读完数字，先读掉该行余下内容。
-- 五位地址用 `printf("%05d",addr)`，空地址单独输出 -1。百分比用 `printf("%.2f%%",100.0*cnt/n)`。
+- 读到 -1 停用 `while (cin >> x && x!=-1)`。含空格的整行用 `string s; getline(cin,s);`。若刚用 `cin >> n` 且正文从下一行开始，先用 `cin.ignore(numeric_limits<streamsize>::max(), '\n');` 跳过本行余下内容，保留正文的开头空格。
+- 五位地址用 `cout << setfill('0') << setw(5) << addr;`，空地址单独输出 -1。`setw` 只管下一项。百分比用 `cout << fixed << setprecision(2) << 100.0*cnt/n << '%';`，这两个格式设置会保留。
 - [[数据结构实验题#1.4 多项式求和|1.4 多项式求和]] 读 n+1 个降幂系数。初值 `double res=0`，每读一个就做 `res=res*x+a`。零次多项式也要读常数项。
 - [ ] 给程序输入 `3 9 0 -2`，检查首尾没有多余空格，再把输出改成逆序。
+
+**上机选容器**　01 已包含下表所需头文件。`using namespace std;` 让你直接写 `queue` 和 `cout`。题目要求手写栈、循环队列或链表时，按指定结构实现。
+
+| 要做什么 | 声明 | 最常用的操作 | 练习 |
+| --- | --- | --- | --- |
+| 按下标访问，数量不定 | `vector<int> a;` | `a.push_back(x)` 追加，`a[i]` 取值 | 03 交集、12 邻接表 |
+| 先取最后放的 | `stack<int> s;` | `s.push(x)`，`s.top()`，`s.pop()` | 05 后缀式、彩虹瓶 |
+| 先取最早放的 | `queue<int> q;` | `q.push(x)`，`q.front()`，`q.pop()` | 06 缓存、09 层序、14 拓扑 |
+
+栈和队列先判非空，再取值，最后 `pop()`。`pop()` 只删除元素。`vector<int> a(n);` 已有 n 项，直接读入 `a[i]`。若打算逐个追加，就从空表开始。
 
 ## 02 左边界二分
 
@@ -149,25 +164,51 @@ LinkList Intersect(LinkList A,LinkList B)
     LinkList p=A->next,q=B->next,tail=A,t;
     while (p && q) {
         if (p->data<q->data) {
-            t=p; p=p->next; free(t);
+            t=p; p=p->next; delete t;
         } else if (p->data>q->data) {
-            t=q; q=q->next; free(t);
+            t=q; q=q->next; delete t;
         } else {
             tail->next=p; tail=p; p=p->next;
-            t=q; q=q->next; free(t);
+            t=q; q=q->next; delete t;
         }
     }
     tail->next=NULL;
     if (!p) p=q;
-    while (p) { t=p; p=p->next; free(t); }
+    while (p) { t=p; p=p->next; delete t; }
     B->next=NULL;
     return A;
 }
 ```
 
-**调用**　`int start,len=LongestRun(a,n,start);`，从 start 连打 len 项。1.6 的 A、B 各有独立头结点，数据结点用 malloc 分配。调用 `Intersect(A,B);` 后从 A->next 输出，B 变空。相等时两边各走一步，重复次数取较小值。详见 [[数据结构#2.3 线性表的链式表示和实现]]。
+**调用**　`int start,len=LongestRun(a,n,start);`，从 start 连打 len 项。1.6 的 A、B 各有独立头结点，数据结点用 `new LNode` 分配。调用 `Intersect(A,B);` 后从 A->next 输出，B 变空。相等时两边各走一步，重复次数取较小值。详见 [[数据结构#2.3 线性表的链式表示和实现]]。
 
 - [ ] `1 2 0 1` 要取第一段。`1 1 2` 与 `1 1 1` 的交集有两个 1。空结果按原题输出 `NULL`。若要并集，较小值也要收下，最后接余段。
+
+> [!tip]- STL 选写 · 1.6 用 vector 求交集
+> 允许顺序存储时调用 `PrintIntersection();`。两行分别读到 -1。相等时各走一步，保留重复次数。
+>
+> ```cpp
+> void PrintIntersection()
+> {
+>     vector<int> a,b;
+>     int x,i=0,j=0;
+>     while (cin >> x && x!=-1) a.push_back(x);
+>     while (cin >> x && x!=-1) b.push_back(x);
+>     bool first=true;
+>     while (i<(int)a.size() && j<(int)b.size()) {
+>         if (a[i]<b[j]) i++;
+>         else if (a[i]>b[j]) j++;
+>         else {
+>             if (!first) cout << ' ';
+>             cout << a[i];
+>             first=false;
+>             i++; j++;
+>         }
+>     }
+>     if (first) cout << "NULL";
+>     cout << '\n';
+> }
+> ```
 
 ## 04 静态链表与循环编号
 
@@ -182,9 +223,10 @@ void PrintList(int b[],int n)
 {
     int i;
     for (i=0;i<n;i++) {
-        printf("%05d %d ",b[i],a[b[i]].key);
-        if (i+1<n) printf("%05d\n",b[i+1]);
-        else printf("-1\n");
+        cout << setfill('0') << setw(5) << b[i] << ' ' << a[b[i]].key << ' ';
+        if (i+1<n) cout << setw(5) << b[i+1];
+        else cout << -1;
+        cout << '\n';
     }
 }
 void SplitList(int h)
@@ -212,9 +254,9 @@ void Joseph(int n,int p)
     for (i=1;i<=n;i++) next[i]=i%n+1;
     for (left=n;left>0;left--) {
         for (i=0;i<(p-1)%left;i++) prev=next[prev];
-        printf("%d",next[prev]);
+        cout << next[prev];
         next[prev]=next[next[prev]];
-        printf(left==1 ? "\n" : " ");
+        cout << (left==1 ? '\n' : ' ');
     }
 }
 ```
@@ -223,38 +265,65 @@ void Joseph(int n,int p)
 
 ## 05 后缀式和栈模拟
 
-[[数据结构实验题#2.0 后缀表达式求值|2.0 后缀表达式求值]] · [[数据结构#3.2 栈的应用举例]]。把整段字符串当作一个记号读。负数 `-3` 是操作数。遇算符先弹右边 b，再弹左边 a。直接调用 `Postfix();` 读到 #。栈空时 top 为 0，压入写 `s[top++]=x`，弹出写 `x=s[--top]`。
+[[数据结构实验题#2.0 后缀表达式求值|2.0 后缀表达式求值]] · [[数据结构#3.2 栈的应用举例]]。把整段字符串当作一个记号读。负数 `-3` 是操作数。遇算符先弹右边 b，再弹左边 a。直接调用 `Postfix();` 读到 #。手写数组栈时，栈空时 top 为 0，压入写 `s[top++]=x`，弹出写 `x=s[--top]`。
 
 ```cpp
 void Postfix(void)
 {
-    static LL s[MAXN];
-    int top=0;
-    LL a,b;
-    char t[32];
-    while (scanf("%31s",t)==1 && strcmp(t,"#")!=0) {
-        if (t[1]!='\0' || !strchr("+-*/",t[0])) {
-            s[top++]=atoll(t);
+    stack<LL> s;
+    string t;
+    while (cin >> t && t!="#") {
+        if (t!="+" && t!="-" && t!="*" && t!="/") {
+            istringstream input(t);   // 把整个记号转成整数，保留负号
+            LL x;
+            if (!(input >> x)) break;
+            s.push(x);
             continue;
         }
-        if (top<2) break;
-        b=s[--top]; a=s[--top];
-        switch (t[0]) {
-            case '+': s[top++]=a+b; break;
-            case '-': s[top++]=a-b; break;
-            case '*': s[top++]=a*b; break;
-            case '/':
-                if (!b) { printf("Error: %lld/0\n",a); return; }
-                s[top++]=a/b;
+        if (s.size()<2) break;        // 报错时还需要原栈顶
+        LL b=s.top(); s.pop();
+        LL a=s.top(); s.pop();
+        if (t=="+") s.push(a+b);
+        else if (t=="-") s.push(a-b);
+        else if (t=="*") s.push(a*b);
+        else {
+            if (!b) { cout << "Error: " << a << "/0\n"; return; }
+            s.push(a/b);
         }
     }
-    if (top==1 && !strcmp(t,"#")) printf("%lld\n",s[0]);
-    else printf("Expression Error: %lld\n",top?s[top-1]:0LL);
+    if (t=="#" && s.size()==1) cout << s.top() << '\n';
+    else cout << "Expression Error: " << (s.empty()?0:s.top()) << '\n';
 }
 ```
 
 - [ ] `8 3 - 0 / #` 输出 `Error: 5/0`。`8 3 #` 剩两个数，输出 `Expression Error: 3`。
 - [[数据结构实验题#2.4 栈操作的合法性|2.4 栈操作的合法性]] 只要高度，S 加一，X 减一，任何前缀都要在 0 到 m 之间，最后必须为零。[[数据结构实验题#2.1 彩虹瓶|2.1 彩虹瓶]] 要真的存颜色。直接装入一箱后，用 while 连续弹出恰好需要的颜色。判失败后也要读完本组。
+
+> [!tip]- STL 选写 · 2.1 彩虹瓶
+> 读入 n、m、k 后，执行 `while (k--) cout << (Rainbow(n,m) ? "YES\n" : "NO\n");`。每次调用使用一个新栈。
+>
+> ```cpp
+> bool Rainbow(int n,int m)
+> {
+>     stack<int> shelf;
+>     int need=1;
+>     bool ok=true;
+>     for (int i=0;i<n;i++) {
+>         int x;
+>         cin >> x;
+>         if (!ok) continue;            // 仍读完本组
+>         if (x==need) {
+>             need++;
+>             while (!shelf.empty() && shelf.top()==need) {
+>                 shelf.pop();
+>                 need++;
+>             }
+>         } else if ((int)shelf.size()==m) ok=false;
+>         else shelf.push(x);
+>     }
+>     return ok && need==n+1;
+> }
+> ```
 
 ## 06 队列与回溯
 
@@ -282,6 +351,31 @@ int Misses(int word[],int n,int cap)
 }
 ```
 
+> [!tip]- STL 选写 · 1.3 用 queue 管理缓存
+> 读入容量 m、单词数 n 后直接输出 `Misses_STL(n,m)`。边读边处理，命中时不移动单词。
+>
+> ```cpp
+> int Misses_STL(int n,int cap)
+> {
+>     queue<int> q;
+>     bool in[1001]={false};
+>     int x,miss=0;
+>     for (int i=0;i<n;i++) {
+>         cin >> x;
+>         if (in[x]) continue;
+>         miss++;
+>         if (cap==0) continue;
+>         if ((int)q.size()==cap) {
+>             in[q.front()]=false;
+>             q.pop();
+>         }
+>         q.push(x);
+>         in[x]=true;
+>     }
+>     return miss;
+> }
+> ```
+
 - [ ] 容量 2，读 `1 2 1 3 1`，查外存 4 次。第三次读入的 1 命中但不改变队首。[[数据结构实验题#2.2 银行业务队列简单模拟|2.2 银行业务队列简单模拟]] 分成两个队列，按 A、A、B 顺序各自判空取人，直到两队都空。
 - [[数据结构实验题#2.3 求解迷宫从入口到出口的路径|2.3 求解迷宫从入口到出口的路径]] 令 len=0，调用 `Search(1,1,n)`，按右、下、左、上找第一条路径。成功输出 path 的前 len 对坐标，失败输出 NO。进入时标记并记录坐标，成功立即返回，失败撤销。若改求最少步数，换到 [[#12 图的 DFS 与 BFS]]。
 
@@ -302,6 +396,37 @@ int Search(int x,int y,int n)
     return 0;
 }
 ```
+
+> [!tip]- STL 选写 · 2.2 两个窗口排队
+> 读完人数 n 后调用 `Bank(n);`。`Serve` 用引用修改原队列和空格标记。某窗口空了就跳过它。
+>
+> ```cpp
+> void Serve(queue<int> &q,bool &first)
+> {
+>     if (q.empty()) return;
+>     if (!first) cout << ' ';
+>     cout << q.front();
+>     q.pop();
+>     first=false;
+> }
+> void Bank(int n)
+> {
+>     queue<int> a,b;
+>     bool first=true;
+>     for (int i=0;i<n;i++) {
+>         int x;
+>         cin >> x;
+>         if (x%2) a.push(x);
+>         else b.push(x);
+>     }
+>     while (!a.empty() || !b.empty()) {
+>         Serve(a,first);
+>         Serve(a,first);
+>         Serve(b,first);
+>     }
+>     cout << '\n';
+> }
+> ```
 
 ## 07 稀疏矩阵与中心扩展
 
@@ -329,9 +454,9 @@ int Add(Triple a[],int m,Triple b[],int n,Triple c[])
     while (j<n) c[k++]=b[j++];
     return k;
 }
-int Palindrome(char s[])
+int Palindrome(const string &s)
 {
-    int i,d,l,r,n=(int)strlen(s),best=0;
+    int i,d,l,r,n=(int)s.size(),best=0;
     for (i=0;i<n;i++)
         for (d=0;d<=1;d++) {
             l=i; r=i+d;
@@ -347,11 +472,11 @@ int Palindrome(char s[])
 
 ## 08 KMP 的两次回退
 
-[[数据结构实验题#3.4 【模板】KMP字符串匹配|3.4 【模板】KMP字符串匹配]] · [[数据结构#4.3.2 KMP 算法]]。按教材从 1 编号。读入到 S+1 和 T+1，各留长度加 2 格。j 是下一位待比较的位置。失配只退 j，整串命中后退到 next[m+1]。实验要输出前 i 个字符的最长相等真前后缀长度，即 `next[i+1]-1`。例如 aaa 的 next 为 0、1、2、3，命中后 j 回到 3，已匹配的两个 a 仍有效。
+[[数据结构实验题#3.4 【模板】KMP字符串匹配|3.4 【模板】KMP字符串匹配]] · [[数据结构#4.3.2 KMP 算法]]。按教材从 1 编号。调用 `string S,T; cin >> S >> T; KMP(S,T);`。函数给两个串各加一个占位字符，下标 1 才是正文。j 是下一位待比较的位置。失配只退 j，整串命中后退到 next[m+1]。实验要输出前 i 个字符的最长相等真前后缀长度，即 `next[i+1]-1`。例如 aaa 的 next 为 0、1、2、3，命中后 j 回到 3，已匹配的两个 a 仍有效。
 
 ```cpp
 /* T[1..m]，额外求 next[m+1]，完整匹配后继续用它 */
-void GetNext(const char T[],int m,int next[])
+void GetNext(const string &T,int m,vector<int> &next)
 {
     int i=1,j=0;
     next[1]=0;
@@ -361,20 +486,23 @@ void GetNext(const char T[],int m,int next[])
         } else j=next[j];
     }
 }
-void KMP(const char S[],const char T[],int next[])
+void KMP(string S,string T)
 {
-    int n=(int)strlen(S+1),m=(int)strlen(T+1),i=1,j=1;
+    int n=(int)S.size(),m=(int)T.size(),i=1,j=1;
+    S=" "+S;
+    T=" "+T;
+    vector<int> next(m+2);
     if (!m) return;
     GetNext(T,m,next);
     while (i<=n) {
         if (j==0 || S[i]==T[j]) { i++; j++; }
         else j=next[j];
         if (j==m+1) {
-            printf("%d\n",i-m);
+            cout << i-m << '\n';
             j=next[j];
         }
     }
-    for (i=1;i<=m;i++) printf("%d%c",next[i+1]-1,i==m?'\n':' ');
+    for (i=1;i<=m;i++) cout << next[i+1]-1 << (i==m?'\n':' ');
 }
 ```
 
@@ -386,7 +514,13 @@ void KMP(const char S[],const char T[],int next[])
 
 **跟算一次**　后序 `4 2 3 1`，中序 `4 2 1 3`。后序最后的 1 是根。中序里根左边有两个结点，所以左子树后序是 `4 2`，右子树后序是 `3`。先看根再递归得 `1 2 4 3`，逐层出队得 `1 2 3 4`。
 
+**4.3 可直接运行**　`BiTree` 已经是指针类型。队列里存结点指针，出队后才能沿指针找到孩子。先入左再入右，同层就从左往右输出。
+
 ```cpp
+#include <iostream>
+#include <queue>
+using namespace std;
+
 typedef struct BiTNode {
     int data;
     struct BiTNode *lchild,*rchild;
@@ -398,7 +532,7 @@ BiTree Build(int post[],int in[],int n)
     int k=0;
     if (n==0) return NULL;
     while (in[k]!=post[n-1]) k++;
-    T=(BiTree)malloc(sizeof(BiTNode));
+    T=new BiTNode;
     T->data=post[n-1];
     T->lchild=Build(post,in,k);
     T->rchild=Build(post+k,in+k+1,n-k-1);
@@ -407,27 +541,71 @@ BiTree Build(int post[],int in[],int n)
 void PreOrder(BiTree T)
 {
     if (!T) return;
-    printf(" %d",T->data);
+    cout << ' ' << T->data;
     PreOrder(T->lchild);
     PreOrder(T->rchild);
 }
 void LevelOrder(BiTree T)
 {
-    static BiTree q[MAXN];
-    int f=0,r=0;
-    if (T) q[r++]=T;
-    while (f<r) {
-        T=q[f++];
-        if (f>1) printf(" ");
-        printf("%d",T->data);
-        if (T->lchild) q[r++]=T->lchild;
-        if (T->rchild) q[r++]=T->rchild;
+    if (!T) return;                 // 空树没有结点可输出
+    queue<BiTree> q;
+    q.push(T);                      // 根先入队
+    bool first=true;
+    while (!q.empty()) {
+        BiTree cur=q.front();       // 先保存队头指针
+        q.pop();                    // 再删除队头
+        if (!first) cout << ' ';    // 只在两个值之间加空格
+        first=false;
+        cout << cur->data;
+        if (cur->lchild) q.push(cur->lchild);
+        if (cur->rchild) q.push(cur->rchild);
     }
+}
+void Destroy(BiTree T)
+{
+    if (!T) return;
+    Destroy(T->lchild);
+    Destroy(T->rchild);
+    delete T;
+}
+int main()
+{
+    int n;
+    if (!(cin >> n)) return 0;
+    int *post=new int[n], *in=new int[n];
+    for (int i=0;i<n;i++) cin >> post[i];
+    for (int i=0;i<n;i++) cin >> in[i];
+    BiTree T=Build(post,in,n);
+    LevelOrder(T);
+    cout << '\n';
+    Destroy(T);
+    delete[] post;
+    delete[] in;
+    return 0;
 }
 ```
 
-- [ ] `BiTree T=Build(post,in,n);`。4.0 用 `printf("Preorder:"); PreOrder(T);`，4.3 用 `LevelOrder(T);`。最后换行。先试单结点，再试全左链。
+- [ ] **改做 4.0**　只把 `LevelOrder(T);` 换成 `cout << "Preorder:"; PreOrder(T);`。保留下一行换行。用上面的例子，4.0 输出 `Preorder: 1 2 4 3`，4.3 输出 `1 2 3 4`。再试单结点和全左链。
 - [[数据结构实验题#4.1 列出叶结点|4.1 列出叶结点]] 已给孩子编号，从未当过孩子的就是根。层序出队时仅在左右皆空时输出编号。[[数据结构实验题#5.3 小字辈|5.3 小字辈]] 根深度为 1，先算深度，再按编号升序找最深一辈。
+
+> [!tip]- 手写对照 · 数组队列
+> 复用 01 的 MAXN 和 09 的 BiTree。把主函数中的遍历调用换成 `LevelOrderArray(T);`。`f` 指向队头，`r` 指向下一处空位。
+>
+> ```cpp
+> void LevelOrderArray(BiTree T)
+> {
+>     static BiTree q[MAXN];
+>     int f=0,r=0;
+>     if (T) q[r++]=T;
+>     while (f<r) {
+>         T=q[f++];
+>         if (f>1) cout << ' ';
+>         cout << T->data;
+>         if (T->lchild) q[r++]=T->lchild;
+>         if (T->rchild) q[r++]=T->rchild;
+>     }
+> }
+> ```
 
 ## 10 完全树、镜像与搜索树
 
@@ -443,15 +621,16 @@ void FillPost(int u,int n,int post[],int &k,int a[])
 }
 int Complete(BiTree T)
 {
-    static BiTree q[2*MAXN+1];
-    int f=0,r=0,gap=0;
-    q[r++]=T;
-    while (f<r) {
-        T=q[f++];
-        if (!T) { gap=1; continue; }
+    queue<BiTree> q;
+    bool gap=false;
+    q.push(T);
+    while (!q.empty()) {
+        BiTree cur=q.front();
+        q.pop();
+        if (!cur) { gap=true; continue; }
         if (gap) return 0;
-        q[r++]=T->lchild;
-        q[r++]=T->rchild;
+        q.push(cur->lchild);  // 两个位置都入队，不能照抄 09 的非空判断
+        q.push(cur->rchild);
     }
     return 1;
 }
@@ -596,6 +775,62 @@ void BFS(int s,int limit)
 - [ ] 手画边 0–1、0–2、1–3，另加孤立点 4。从 0 开始 DFS 得 0、1、3、2。BFS 得 0、1、2、3。先 Reset(n)，从小到大扫描，遇到 dist[u]==-1 就记下当前 cnt，再调 DFS(u)，只输出 seq 中新增的一段。换 BFS 前再 Reset(n)，同样补扫并调用 BFS(u,-1)。同一轮各分量之间不要重置。
 - [[数据结构实验题#6.1 图深度优先遍历|6.1 图深度优先遍历]] 只建单向边，按顺序补扫未访问点。[[数据结构实验题#6.2 路径判断|6.2 路径判断]] 只跑一遍 `Reset(n); BFS(i,-1);`，看 `dist[j]!=-1`。[[数据结构实验题#6.4 六度空间|6.4 六度空间]] 则每个起点都重置距离，调用 `Reset(n); BFS(s,6);`，统计距离非负的点，包含自己。原题从 1 编号，存边时减一、输出时加一。
 
+> [!tip]- STL 选写 · 6.0 用 vector 存邻居，queue 做 BFS
+> 独立使用，读完顶点数 n 和无向边数 m 后调用 `Components(n,m);`。先排序，再遍历。每轮只清一次标记，孤立点也要单独输出。
+>
+> ```cpp
+> vector<int> g[MAXN];
+> bool seen[MAXN];
+>
+> void VisitDFS(int u)
+> {
+>     seen[u]=true;
+>     cout << u << ' ';
+>     for (int i=0;i<(int)g[u].size();i++) {
+>         int v=g[u][i];
+>         if (!seen[v]) VisitDFS(v);
+>     }
+> }
+> void VisitBFS(int s)
+> {
+>     queue<int> q;
+>     seen[s]=true;
+>     q.push(s);
+>     while (!q.empty()) {
+>         int u=q.front();
+>         q.pop();
+>         cout << u << ' ';
+>         for (int i=0;i<(int)g[u].size();i++) {
+>             int v=g[u][i];
+>             if (seen[v]) continue;
+>             seen[v]=true;            // 入队时标记，避免重复入队
+>             q.push(v);
+>         }
+>     }
+> }
+> void Components(int n,int m)
+> {
+>     for (int i=0;i<n;i++) g[i].clear();
+>     while (m--) {
+>         int u,v;
+>         cin >> u >> v;
+>         g[u].push_back(v);
+>         g[v].push_back(u);
+>     }
+>     for (int i=0;i<n;i++) sort(g[i].begin(),g[i].end());
+>     for (int pass=0;pass<2;pass++) {
+>         fill(seen,seen+n,false);
+>         for (int i=0;i<n;i++) {
+>             if (seen[i]) continue;
+>             cout << "{ ";
+>             if (pass==0) VisitDFS(i);
+>             else VisitBFS(i);
+>             cout << "}\n";
+>         }
+>     }
+> }
+> ```
+
 ## 13 并查集与最小生成树
 
 [[数据结构实验题#6.5 公路村村通|6.5 公路村村通]] · [[数据结构#7.4.3 最小生成树]]。问“连起来最少多少钱”时，按边权递增选连接不同集合的边。问“从一个点出发到另一个点”转到 15。这里顶点从 1 开始，边放在 e[0..m-1]。sort 的比较函数只回答“前者是否排在后者之前”。相等时返回 false，不能写 <=。
@@ -636,23 +871,25 @@ LL Kruskal(Edge e[],int n,int m)
 ```cpp
 int Schedule(int n,LL &finish)
 {
-    static int indeg[MAXN],q[MAXN];
-    static LL ve[MAXN];
-    int i,p,u,v,f=0,r=0;
+    vector<int> indeg(n,0);
+    vector<LL> ve(n,0);
+    queue<int> q;
+    int done=0;
     finish=0;
-    for (i=0;i<n;i++) { indeg[i]=0; ve[i]=0; }
-    for (p=0;p<tot;p++) indeg[edge[p].to]++;
-    for (i=0;i<n;i++) if (!indeg[i]) q[r++]=i;
-    while (f<r) {
-        u=q[f++];
-        if (ve[u]>finish) finish=ve[u];
-        for (p=head[u];p!=-1;p=edge[p].next) {
-            v=edge[p].to;
-            if (ve[u]+edge[p].w>ve[v]) ve[v]=ve[u]+edge[p].w;
-            if (--indeg[v]==0) q[r++]=v;
+    for (int p=0;p<tot;p++) indeg[edge[p].to]++;
+    for (int i=0;i<n;i++) if (!indeg[i]) q.push(i);
+    while (!q.empty()) {
+        int u=q.front();
+        q.pop();
+        done++;                     // 队列清空后，用出队总数判环
+        finish=max(finish,ve[u]);
+        for (int p=head[u];p!=-1;p=edge[p].next) {
+            int v=edge[p].to;
+            ve[v]=max(ve[v],ve[u]+edge[p].w);
+            if (--indeg[v]==0) q.push(v);
         }
     }
-    return f;
+    return done;
 }
 ```
 
@@ -724,7 +961,7 @@ int Center(int n,LL &best)
 
 ## 17 账号与平方探测
 
-[[数据结构实验题#8.1 QQ帐户的申请与登陆|8.1 QQ帐户的申请与登陆]] · [[数据结构#9.3 哈希表]]。用链地址法。号码用 LL，密码用 char 数组。按 `h=qq%P` 找桶，沿 next 比较完整号码。申请时若找到就输出 ERROR: Exist，否则头插并输出 New: OK。登录时先判空，再用 strcmp 比密码，分别输出 ERROR: Not Exist、ERROR: Wrong PW 或 Login: OK。
+[[数据结构实验题#8.1 QQ帐户的申请与登陆|8.1 QQ帐户的申请与登陆]] · [[数据结构#9.3 哈希表]]。用链地址法。号码用 LL，密码用 string。按 `h=qq%P` 找桶，沿 next 比较完整号码。申请时若找到就输出 ERROR: Exist，否则头插并输出 New: OK。登录时先判空，再用 == 比密码，分别输出 ERROR: Not Exist、ERROR: Wrong PW 或 Login: OK。
 
 > [!tip]- STL 选写 · 8.1 用 map 管理账号
 > 读完操作数 n 后调用 Accounts(n)。登录用 find，直接读取 db[id] 会把未注册账号插入表中。8.4 要求输出具体槽号，仍需手写平方探测。
@@ -758,26 +995,26 @@ int Center(int n,LL &best)
 [[数据结构实验题#8.4 字符串关键字的散列映射|8.4 字符串关键字的散列映射]] 要输出**确切槽号**。取末三位，A 映射为 0。按原地址、正 1、负 1、正 4、负 4 依次试探。
 
 ```cpp
-char tab[20005][16];
-int PutKey(const char s[],int p)
+string tab[20005];
+int PutKey(const string &s,int p)
 {
-    int i=(int)strlen(s)-3,h=0,d,x,step;
+    int i=(int)s.size()-3,h=0,d,x,step;
     if (i<0) i=0;
-    for (;s[i];i++) h=(h*32+s[i]-'A')%p;
+    for (;i<(int)s.size();i++) h=(h*32+s[i]-'A')%p;
     for (d=0;d<p;d++) {
         step=(int)((LL)d*d%p);
         x=(h+step)%p;
-        if (!tab[x][0] || !strcmp(tab[x],s)) break;
+        if (tab[x].empty() || tab[x]==s) break;
         x=(h-step+p)%p;
-        if (!tab[x][0] || !strcmp(tab[x],s)) break;
+        if (tab[x].empty() || tab[x]==s) break;
     }
     if (d==p) return -1;
-    strcpy(tab[x],s);
+    tab[x]=s;
     return x;
 }
 ```
 
-- [ ] `清零 tab，令 p=7`，依次放 A、H、A，结果 0、1、0。比较的是完整关键字，重复键不新占格。
+- [ ] 令 `int p=7;`，用 `fill(tab,tab+p,string());` 清空表，依次放 A、H、A，结果 0、1、0。比较的是完整关键字，重复键不新占格。
 
 ## 18 排序、分类与名次
 
@@ -795,7 +1032,7 @@ void MergeSort(LL a[],LL tmp[],int l,int r)
     while (j<r) tmp[k++]=a[j++];
     for (i=l;i<r;i++) a[i]=tmp[i];
 }
-typedef struct { char id[16]; int de,cai,group; } Student;
+typedef struct { string id; int de,cai,group; } Student;
 int Category(int de,int cai,int l,int h)
 {
     if (de<l || cai<l) return -1;
@@ -809,19 +1046,19 @@ bool CmpStudent(const Student &a,const Student &b)
     if (a.group!=b.group) return a.group<b.group;
     if (a.de+a.cai!=b.de+b.cai) return a.de+a.cai>b.de+b.cai;
     if (a.de!=b.de) return a.de>b.de;
-    return strcmp(a.id,b.id)<0;
+    return a.id<b.id;
 }
 ```
 
-- [ ] a 和 tmp 都用 LL 数组，调用 `MergeSort(a,tmp,0,n)`。德才论先用 Category 计算 group，只留非负类，共 k 人。用 `sort(v,v+k,CmpStudent)`，依次比较类别、总分、德分和考号。
+- [ ] a 和 tmp 都用 LL 数组，调用 `MergeSort(a,tmp,0,n)`。德才论先用 Category 计算 group，只留非负类，共 k 人。数组用 `sort(v,v+k,CmpStudent)`，若用 `vector<Student> v;` 和 `v.push_back(x);` 收集达标者，则用 `sort(v.begin(),v.end(),CmpStudent)`，依次比较类别、总分、德分和考号。
 - [[数据结构实验题#9.5 PAT排名汇总|9.5 PAT排名汇总]] 先按考点再按全体，各跑一次下面的函数。考号存字符串可保留前导零。考号影响输出顺序，同分仍同名次。
 
 ```cpp
-typedef struct { char id[16]; int score,site,local,all; } Row;
+typedef struct { string id; int score,site,local,all; } Row;
 bool CmpRow(const Row &a,const Row &b)
 {
     if (a.score!=b.score) return a.score>b.score;
-    return strcmp(a.id,b.id)<0;
+    return a.id<b.id;
 }
 void RankRows(Row a[],int n,int local)
 {
