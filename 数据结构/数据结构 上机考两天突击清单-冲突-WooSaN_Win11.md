@@ -58,7 +58,7 @@ tags:
 #include <string>
 #include <sstream>
 #include <limits>
-#include <cstdlib>    // abs
+#include <cstdlib>    // abs、malloc、free
 #include <vector>
 #include <stack>
 #include <queue>
@@ -164,23 +164,23 @@ LinkList Intersect(LinkList A,LinkList B)
     LinkList p=A->next,q=B->next,tail=A,t;
     while (p && q) {
         if (p->data<q->data) {
-            t=p; p=p->next; delete t;
+            t=p; p=p->next; free(t);
         } else if (p->data>q->data) {
-            t=q; q=q->next; delete t;
+            t=q; q=q->next; free(t);
         } else {
             tail->next=p; tail=p; p=p->next;
-            t=q; q=q->next; delete t;
+            t=q; q=q->next; free(t);
         }
     }
     tail->next=NULL;
     if (!p) p=q;
-    while (p) { t=p; p=p->next; delete t; }
+    while (p) { t=p; p=p->next; free(t); }
     B->next=NULL;
     return A;
 }
 ```
 
-**调用**　`int start,len=LongestRun(a,n,start);`，从 start 连打 len 项。1.6 的 A、B 各有独立头结点，数据结点用 `new LNode` 分配。调用 `Intersect(A,B);` 后从 A->next 输出，B 变空。相等时两边各走一步，重复次数取较小值。详见 [[数据结构#2.3 线性表的链式表示和实现]]。
+**调用**　`int start,len=LongestRun(a,n,start);`，从 start 连打 len 项。1.6 的 A、B 各有独立头结点，头结点和数据结点都用 `LinkList p=(LinkList)malloc(sizeof(LNode));` 分配，分配成功后令 `p->next=NULL;`。调用 `Intersect(A,B);` 后从 A->next 输出，B 变空。输出完后用 `free` 逐个释放 A 的剩余结点和两个头结点。相等时两边各走一步，重复次数取较小值。详见 [[数据结构#2.3 线性表的链式表示和实现]]。
 
 - [ ] `1 2 0 1` 要取第一段。`1 1 2` 与 `1 1 1` 的交集有两个 1。空结果按原题输出 `NULL`。若要并集，较小值也要收下，最后接余段。
 
@@ -518,6 +518,7 @@ void KMP(string S,string T)
 
 ```cpp
 #include <iostream>
+#include <cstdlib>
 #include <queue>
 using namespace std;
 
@@ -532,7 +533,8 @@ BiTree Build(int post[],int in[],int n)
     int k=0;
     if (n==0) return NULL;
     while (in[k]!=post[n-1]) k++;
-    T=new BiTNode;
+    T=(BiTree)malloc(sizeof(BiTNode));
+    if (!T) exit(EXIT_FAILURE);
     T->data=post[n-1];
     T->lchild=Build(post,in,k);
     T->rchild=Build(post+k,in+k+1,n-k-1);
@@ -566,21 +568,28 @@ void Destroy(BiTree T)
     if (!T) return;
     Destroy(T->lchild);
     Destroy(T->rchild);
-    delete T;
+    free(T);
 }
 int main()
 {
     int n;
     if (!(cin >> n)) return 0;
-    int *post=new int[n], *in=new int[n];
+    if (n<=0) { cout << '\n'; return 0; }
+    int *post=(int *)malloc(n*sizeof(int));
+    int *in=(int *)malloc(n*sizeof(int));
+    if (!post || !in) {
+        free(post);
+        free(in);
+        return 1;
+    }
     for (int i=0;i<n;i++) cin >> post[i];
     for (int i=0;i<n;i++) cin >> in[i];
     BiTree T=Build(post,in,n);
     LevelOrder(T);
     cout << '\n';
     Destroy(T);
-    delete[] post;
-    delete[] in;
+    free(post);
+    free(in);
     return 0;
 }
 ```
