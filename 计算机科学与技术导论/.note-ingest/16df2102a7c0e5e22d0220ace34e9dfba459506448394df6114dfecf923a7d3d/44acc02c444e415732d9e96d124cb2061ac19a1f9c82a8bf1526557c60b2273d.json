@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "target": "计算机科学与技术导论 一天突击清单.md",
+  "note_sha256": "4d66b60e7bf8c41d9e24becac71f7aee747ae591a595571d07cdc96502e9d5f5",
+  "sources": [
+    {
+      "name": "计算机科学与技术导论作业讲评.md",
+      "sha256": "cdc4451b783c0a9941799e95ae6683dac96385a41e731524569d70428a159af2",
+      "locations": [
+        "L1",
+        "L3",
+        "L5",
+        "L7",
+        "L9",
+        "L11",
+        "L13",
+        "L15",
+        "L17",
+        "L19",
+        "L21",
+        "L23",
+        "L25",
+        "L27",
+        "L29",
+        "L31",
+        "L33"
+      ]
+    },
+    {
+      "name": "计算机科学与技术导论.md",
+      "sha256": "79f31ba25c4d3b2489df1fc9e4f93fd77b603dcbcffa9d9cc1fc42a3a018228e",
+      "locations": [
+        "L1"
+      ]
+    }
+  ],
+  "points": [
+    {
+      "topic": "1 第 1 章　概念、特点和用途",
+      "refs": [
+        "S1.1"
+      ],
+      "status": "included",
+      "section": "## 第 1 章　概念、特点和用途",
+      "line_sha256": "6820769922db0540a656b9fa4bf357ca1d60ffcde3380d000528854e92ae399f"
+    },
+    {
+      "topic": "2 5 第三讲作业全套验算",
+      "refs": [
+        "S1.2"
+      ],
+      "status": "included",
+      "section": "### 5 第三讲作业全套验算",
+      "line_sha256": "c1fb3123a4ef8c05902800e85f05de7e7ee943c7af9033f3528da313c187752f"
+    },
+    {
+      "topic": "3 2 原码、反码、补码与溢出",
+      "refs": [
+        "S1.3"
+      ],
+      "status": "included",
+      "section": "### 2 原码、反码、补码与溢出",
+      "line_sha256": "5fabcd75772b04e2884dec6940755d103f3ae308ec10630a23e6da29c5e0d730"
+    },
+    {
+      "topic": "4 4 浮点数范围与规格化条件",
+      "refs": [
+        "S1.4"
+      ],
+      "status": "included",
+      "section": "### 4 浮点数范围与规格化条件",
+      "line_sha256": "e1640fbb59dabdfb36c2c911d08890ca92916105826e83803611f3d74e126148"
+    },
+    {
+      "topic": "5 2.6 出栈次序与队列",
+      "refs": [
+        "S1.5"
+      ],
+      "status": "included",
+      "section": "### 2.6 出栈次序与队列",
+      "line_sha256": "7a717af09a5128158d6e880f6e4f7961c330bc35b36e029346e171dac6e2e988"
+    },
+    {
+      "topic": "6 讲评原题　三个变量的真值表",
+      "refs": [
+        "S1.6"
+      ],
+      "status": "included",
+      "section": "### 讲评原题　三个变量的真值表",
+      "line_sha256": "27ee156c333cf6fe3b355a9b8b665b02c8e3d8e5c62d219caf66b3a84356646e"
+    },
+    {
+      "topic": "7 讲评原题　从展开到吸收",
+      "refs": [
+        "S1.7"
+      ],
+      "status": "included",
+      "section": "### 讲评原题　从展开到吸收",
+      "line_sha256": "4b54fc5462b45ef976db50c52265025f606ec1c0aedd57ef21dd6991fc7804c3"
+    },
+    {
+      "topic": "8 第 3 章　硬件、存储与总线",
+      "refs": [
+        "S1.8"
+      ],
+      "status": "included",
+      "section": "## 第 3 章　硬件、存储与总线",
+      "line_sha256": "7d73546eeedb288d279c8f97beeb41044eadd4b698e382d0a4376026b3ff39b3"
+    },
+    {
+      "topic": "9 4.2 选择题与简答题",
+      "refs": [
+        "S1.9"
+      ],
+      "status": "included",
+      "section": "### 4.2 选择题与简答题",
+      "line_sha256": "d9f6b24a55a0e95b66e2c0ba217e935c318a622db98293dee55a3f5d0cd3ee13"
+    },
+    {
+      "topic": "10 6.1 从学生成绩表理解数据库",
+      "refs": [
+        "S1.10"
+      ],
+      "status": "included",
+      "section": "### 6.1 从学生成绩表理解数据库",
+      "line_sha256": "5d5e3bb706e4a2924f717c31c9a4eb6c7d4144b9e67093808353f41ac55d5bc6"
+    },
+    {
+      "topic": "11 SQL 作业五问",
+      "refs": [
+        "S1.11"
+      ],
+      "status": "included",
+      "section": "### SQL 作业五问",
+      "line_sha256": "1959de36816111ec1313e5ee18976de346b7135c4c45be5586d7f17e2f32b44b"
+    },
+    {
+      "topic": "12 第 7 章　多媒体与表示方式",
+      "refs": [
+        "S1.12"
+      ],
+      "status": "included",
+      "section": "## 第 7 章　多媒体与表示方式",
+      "line_sha256": "92442768d1243ad2b22f9fc960950cfed07f598cdb9b16106f440c25766c4356"
+    },
+    {
+      "topic": "13 8.2 两套体系的比较题",
+      "refs": [
+        "S1.13"
+      ],
+      "status": "included",
+      "section": "### 8.2 两套体系的比较题",
+      "line_sha256": "90ed7d4c285fbdf4bdd6fa9cf8bdd4fa340d36b2ce59fd5d7395675ecb7a174a"
+    },
+    {
+      "topic": "14 8.4 传统分类地址怎么答",
+      "refs": [
+        "S1.14"
+      ],
+      "status": "included",
+      "section": "### 8.4 传统分类地址怎么答",
+      "line_sha256": "2daea242edd9403b61a9645c6a6f12c07ccdd4ce1382516e707c0b57f3744fc4"
+    },
+    {
+      "topic": "15 第 9 章　软件工程与生存期",
+      "refs": [
+        "S1.15"
+      ],
+      "status": "included",
+      "section": "## 第 9 章　软件工程与生存期",
+      "line_sha256": "eb8e207a10f40f6a6b46019da8d171e3b0954421a8bf80b8fb03ccaf53a4447d"
+    },
+    {
+      "topic": "16 第 10 章　信息安全与防火墙",
+      "refs": [
+        "S1.16"
+      ],
+      "status": "included",
+      "section": "## 第 10 章　信息安全与防火墙",
+      "line_sha256": "5b9c7ccf2fe80e9d592391bee4ec00e75a2998cc8b3a9c5ff9a7af8274035769"
+    },
+    {
+      "topic": "17 计算机科学与技术导论 一天突击清单",
+      "refs": [
+        "S1.17"
+      ],
+      "status": "included",
+      "section": "# 计算机科学与技术导论 一天突击清单",
+      "line_sha256": "5d937758c4c603e5948655438ed41ad7359ed2069bfc7a90ad3e39ffffe72277"
+    },
+    {
+      "topic": "18 5.2 Excel 的公式、引用和数据处理",
+      "refs": [
+        "S2.1"
+      ],
+      "status": "included",
+      "section": "### 5.2 Excel 的公式、引用和数据处理",
+      "line_sha256": "b2666c5e74471c628ec94325c9c7999f6681537d12a6c5fb942796676a696431"
+    }
+  ],
+  "id": "44acc02c444e415732d9e96d124cb2061ac19a1f9c82a8bf1526557c60b2273d",
+  "recorded_at": "2026-12-20T14:52:12.648686+00:00",
+  "version": "2.1.0-beta.1"
+}
