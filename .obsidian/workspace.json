@@ -8,7 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "a15f918d61259d52",
+            "id": "03aa4b4b5dbc7355",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -96,8 +96,8 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "数据结构/数据结构 上机考两天突击清单.md",
-                "collapseAll": true,
+                "file": "大学物理（下）/大学物理（下）.md",
+                "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": true,
@@ -233,14 +233,15 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "a15f918d61259d52",
+  "active": "03aa4b4b5dbc7355",
   "lastOpenFiles": [
-    "数据结构/数据结构.md",
-    "数据结构/数据结构 上机考两天突击清单.md",
-    "数据结构/数据结构实验题.md",
     "数据结构/数据结构 期中突击清单.md",
-    "面向对象程序设计/面向对象 易错点.md",
+    "conflict-files-obsidian-git.md",
+    "数据结构/数据结构 上机考两天突击清单.md",
+    "数据结构/数据结构 上机考两天突击清单-冲突-WooSaN_Win11.md",
+    "数据结构/数据结构实验题.md",
     "数据结构/数据结构习题集.md",
+    "数据结构/数据结构.md",
     "离散数学/离散数学.md",
     "具身智能/Zotero Notes/Fine-Tuning Vision-Language-Action Models - Optimizing Speed and Success.md",
     "电力电子技术/电力电子技术.md",
@@ -274,7 +275,6 @@
     "具身智能/Zotero Notes/RT-2 - Vision-Language-Action Models Transfer Web Knowledge to Robotic Control.md",
     "具身智能/Zotero Notes/imgs/smolvla",
     "具身智能/Zotero Notes/OpenVLA - An Open-Source Vision-Language-Action Model.md",
-    "具身智能/Zotero Notes/Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware.md",
     "数据结构/sed7ypn4c",
     "数据结构/sedCvJTjn",
     "数据结构/sedL1xgFu",
