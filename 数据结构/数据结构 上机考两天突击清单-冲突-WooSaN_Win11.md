@@ -63,6 +63,9 @@ tags:
 #include <stack>
 #include <queue>
 #include <algorithm>
+#include <cstring>
+#include <functional>
+#include <map>
 using namespace std;
 
 typedef long long LL;
@@ -98,6 +101,63 @@ int main(void)
 | 先取最早放的 | `queue<int> q;` | `q.push(x)`，`q.front()`，`q.pop()` | 06 缓存、09 层序、14 拓扑 |
 
 栈和队列先判非空，再取值，最后 `pop()`。`pop()` 只删除元素。`vector<int> a(n);` 已有 n 项，直接读入 `a[i]`。若打算逐个追加，就从空表开始。
+
+### 常用函数速查
+
+**多组数据先想清楚，下一组还要按原下标写吗？** 要保留原长度就用 `fill`，要从空表重新追加就用 `clear`。
+
+| 目的 | 写法 | 执行后 |
+| --- | --- | --- |
+| 整个 int 数组清零 | `memset(a,0,sizeof a);` | 每个字节都变为 0 |
+| 距离数组前 n 项置为 −1 | `fill(dist,dist+n,-1);` | 改动下标 0 到 n−1 |
+| 一基数组下标 1 到 n 置为 INF | `fill(d+1,d+n+1,INF);` | 保留 d[0]，d 用 LL 数组 |
+| 保留 vector 长度，全部清零 | `fill(v.begin(),v.end(),0);` | 原下标仍可用 |
+| 重新建立 n 项 | `v.assign(n,-1);` | 长度变为 n，每项都是 −1 |
+| 清空 vector、string、map | `v.clear();`、`str.clear();`、`db.clear();` | 元素数变为 0 |
+| 清空 stack、queue、priority_queue | `while (!q.empty()) q.pop();` | 这三种容器都没有 `clear()` |
+
+**容易写错的三处**
+
+- `memset` 在 `<cstring>` 中，第三个参数是字节数。`memset(a,1,sizeof a)` 对常见的 4 字节 int 会得到 16843009。要每项都是 1，写 `fill(a,a+n,1);`。有 `string`、`vector` 等成员的结构体不要用 `memset` 清零。
+- 函数形参 `int a[]` 和 `malloc` 得到的 `int *a` 都是指针，`sizeof a` 只给出指针大小。已知元素数 n 时，用 `fill(a,a+n,0);`。填二维数组时可逐行写 `for (int i=0;i<r;i++) fill(a[i],a[i]+c,0);`。
+- `vector<int> v;` 执行 `v.clear()` 后不能直接写 `v[0]`。先 `v.push_back(x)` 或 `v.resize(n)`。`resize` 保留原来仍在范围内的元素，`assign` 会重写全部元素。
+
+**第 12 节怎么选**　同一张图从不同起点跑 BFS，只重置访问标记。换一张图才清空邻接表。
+
+```cpp
+void ResetGraph(vector<int> g[],bool seen[],int n,bool newGraph)
+{
+    fill(seen,seen+n,false);       // 每轮遍历前清标记
+    if (newGraph) {
+        for (int i=0;i<n;i++) g[i].clear();  // 新图读边前清旧边
+    }
+}
+```
+
+**容器取值和删除**　下表各行独立。`empty()` 为空时返回 true，`size()` 返回元素个数。取栈顶、队头、队尾或删除元素前先判非空。
+
+| 容器 | 放入 | 查看 | 删除 |
+| --- | --- | --- | --- |
+| `vector<int> v;` | `v.push_back(x)` | `v[i]`、`v.front()`、`v.back()` | `v.pop_back()` 删末项 |
+| `stack<int> s;` | `s.push(x)` | `s.top()` 栈顶 | `s.pop()` |
+| `queue<int> q;` | `q.push(x)` | `q.front()` 队头、`q.back()` 队尾 | `q.pop()` 删队头 |
+| `priority_queue<int> h;` | `h.push(x)` | `h.top()` 最大值 | `h.pop()` 删堆顶 |
+
+- **11 小根堆**　写 `priority_queue<int, vector<int>, greater<int> > h;`，此时 `h.top()` 取最小值。`greater` 在 `<functional>` 中。
+- **17 账号**　`map<LL,string> db;` 用 `db[id]=pw;` 存密码，`db.find(id)==db.end()` 表示未注册。只查是否存在也可用 `db.count(id)`，结果为 0 或 1。`db.erase(id)` 删除该账号。直接读 `db[id]` 会创建缺失的键。
+- **字符串**　`str.size()` 取长度，`str.substr(i,k)` 从下标 i 起最多取 k 个字符，`str.find("abc")==string::npos` 表示没找到。第 05 节用 `istringstream input(t); LL x; input >> x;` 把 `"-3"` 转成整数。
+
+**`<algorithm>` 常用函数**　范围写成左闭右开，`a+n` 和 `v.end()` 都指向末项之后，不能解引用。
+
+| 需求 | 写法 |
+| --- | --- |
+| 升序、降序 | `sort(a,a+n);`、`sort(v.begin(),v.end(),greater<int>());` |
+| 第一个 ≥ x 的下标 | `int l=lower_bound(a,a+n,x)-a;` |
+| 第一个 > x 的下标 | `int r=upper_bound(a,a+n,x)-a;` |
+| 反转、交换 | `reverse(v.begin(),v.end());`、`swap(a[i],a[j]);` |
+| 两数取小、取大 | `min(x,y)`、`max(x,y)`，两个参数用相同类型 |
+
+二分两行按升序数组写，`r-l` 就是 x 的出现次数。找不到符合边界条件的元素时返回下标 n，检查 `l<n` 后再读 `a[l]`。
 
 ## 02 左边界二分
 
