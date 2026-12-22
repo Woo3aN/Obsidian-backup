@@ -49,8 +49,7 @@
               "title": "README"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -187,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "file:D:/go-music-dl/README.md",
+                "file": "信号与系统/信号与系统 期末突击清单.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -262,8 +261,9 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "3f10286a03f4c554",
+  "active": "a55fa67a45d443ca",
   "lastOpenFiles": [
+    "file:D:/go-music-dl/README.md",
     "file:C:/Users/24431/Downloads/计算机科学与技术导论作业讲评.md",
     "file:C:/Users/24431/AppData/Local/Temp/3471cf9c-6d23-4625-a104-1ca6ac7949c6_go-music-dl_windows_amd64.zip.9c6/README.md",
     "信号与系统/信号与系统 一页公式表.pdf",
@@ -292,7 +292,6 @@
     "conflict-files-obsidian-git.md",
     "离散数学/离散数学.md",
     "具身智能/Zotero Notes/Fine-Tuning Vision-Language-Action Models - Optimizing Speed and Success.md",
-    "电力电子技术/电力电子技术.md",
     "数据结构/imgs/ch9-2-2-B树分裂.png",
     "数据结构/imgs/ch9-2-2-B树查找.png",
     "数据结构/imgs/ch9-2-2-B加树.png",
