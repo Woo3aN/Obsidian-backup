@@ -41,12 +41,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "电力电子技术/电力电子技术实验 六选一复习清单.md",
+                "file": "信号与系统/信号与系统 期末突击清单.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "电力电子技术实验 六选一复习清单"
+              "title": "信号与系统 期末突击清单"
             }
           },
           {
@@ -201,7 +204,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "电力电子技术/电力电子技术实验 六选一复习清单.md",
+                "file": "信号与系统/信号与系统 期末突击清单.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -278,8 +281,8 @@
   },
   "active": "3f10286a03f4c554",
   "lastOpenFiles": [
-    "电力电子技术/电力电子技术.md",
     "电力电子技术/电力电子技术实验 六选一复习清单.md",
+    "电力电子技术/电力电子技术.md",
     "信号与系统/信号与系统 课件公式双面版.pdf",
     "信号与系统/信号与系统 期末突击清单.md",
     "file:C:/Users/24431/Downloads/计算机科学与技术导论作业讲评.md",
