@@ -41,7 +41,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人工智能引论/人工智能引论.md",
+                "file": "人工智能引论/人工智能引论-期末精华复习讲义.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -49,7 +49,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "人工智能引论"
+              "title": "人工智能引论-期末精华复习讲义"
             }
           },
           {
@@ -204,7 +204,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人工智能引论/人工智能引论.md",
+                "file": "人工智能引论/人工智能引论-期末精华复习讲义.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -281,9 +281,9 @@
   },
   "active": "3f10286a03f4c554",
   "lastOpenFiles": [
+    "人工智能引论/人工智能引论.md",
     "人工智能引论/人工智能引论-期末精华复习讲义.md",
     "数据结构/数据结构 期末精华讲义.md",
-    "人工智能引论/人工智能引论.md",
     "数据结构/数据结构 期末模拟卷（含折叠解析）.md",
     "数据结构/数据结构 期末七天突击清单.md",
     "数据结构/数据结构实验题.md",
