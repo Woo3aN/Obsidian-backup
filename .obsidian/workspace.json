@@ -40,6 +40,23 @@
               "icon": "lucide-file",
               "title": "人工智能引论-期末精华复习讲义"
             }
+          },
+          {
+            "id": "d04ec2528475578c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/24431/Downloads/人工智能引论_考前精简复习笔记.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "人工智能引论_考前精简复习笔记"
+            }
           }
         ],
         "currentTab": 1
@@ -256,9 +273,10 @@
   },
   "active": "3f10286a03f4c554",
   "lastOpenFiles": [
+    "file:C:/Users/24431/Downloads/人工智能引论_考前精简复习笔记.md",
+    "人工智能引论/人工智能引论-期末精华复习讲义.md",
     "人工智能引论/人工智能引论.md",
     "file:C:/Users/24431/Downloads/计算机科学与技术导论作业讲评.md",
-    "人工智能引论/人工智能引论-期末精华复习讲义.md",
     "数据结构/数据结构 历年试题分类精解.md",
     "数据结构/数据结构 期末精华讲义.md",
     "数据结构/数据结构 期末模拟卷（含折叠解析）.md",
@@ -299,7 +317,6 @@
     "file:C:/Users/24431/Downloads/信号与系统复习课_录音整理.md",
     "file:C:/Users/24431/AppData/Local/Temp/3471cf9c-6d23-4625-a104-1ca6ac7949c6_go-music-dl_windows_amd64.zip.9c6/README.md",
     "AI编程与智能体开发/AI编程与智能体开发.md",
-    "file:C:/Users/24431/Downloads/计算机导论_期末速通复习与课后习题全解.md",
     "未命名.canvas",
     "大学物理（下）/大学物理（下）.md.tmp.2776.7c5267f11f0b",
     "大学物理（下）/大学物理（下）.md.tmp.2776.e92d8fbd2a27"
