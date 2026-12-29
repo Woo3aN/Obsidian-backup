@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人工智能引论/人工智能引论.md",
+                "file": "人工智能引论/人工智能引论-期末精华复习讲义.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "人工智能引论"
+              "title": "人工智能引论-期末精华复习讲义"
             }
           },
           {
@@ -195,7 +195,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人工智能引论/人工智能引论.md",
+                "file": "人工智能引论/人工智能引论-期末精华复习讲义.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -272,9 +272,11 @@
   },
   "active": "225afe150075f597",
   "lastOpenFiles": [
+    "人工智能引论/人工智能引论-期末精华复习讲义.bak-20261229-113303.md",
     "人工智能引论/人工智能引论-期末精华复习讲义.md",
-    "人工智能引论/imgs/ch6-习题-图6.2-Q学习初始状态.png",
     "人工智能引论/人工智能引论.md",
+    "人工智能引论/人工智能引论-期末精华复习讲义.bak-20261229-113311.md",
+    "人工智能引论/imgs/ch6-习题-图6.2-Q学习初始状态.png",
     "file:C:/Users/24431/Downloads/人工智能引论_考前精简复习笔记.md",
     "人工智能引论/imgs/ch4-习题-图4.1-训练误差与测试误差.png",
     "人工智能引论/imgs/ch3-习题-图3.3-蒙特卡洛搜索树.png",
@@ -314,7 +316,6 @@
     "file:D:/go-music-dl/README.md",
     "file:C:/Users/24431/Downloads/信号与系统复习课录音整理.md",
     "file:C:/Users/24431/Downloads/信号与系统复习课_录音整理.md",
-    "file:C:/Users/24431/AppData/Local/Temp/3471cf9c-6d23-4625-a104-1ca6ac7949c6_go-music-dl_windows_amd64.zip.9c6/README.md",
     "未命名.canvas",
     "大学物理（下）/大学物理（下）.md.tmp.2776.7c5267f11f0b",
     "大学物理（下）/大学物理（下）.md.tmp.2776.e92d8fbd2a27"
