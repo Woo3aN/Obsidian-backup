@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "数据结构/数据结构 历年试题分类精解.md",
+                "file": "数据结构/数据结构 期末精华讲义.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "数据结构 历年试题分类精解"
+              "title": "数据结构 期末精华讲义"
             }
           },
           {
@@ -195,7 +195,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "数据结构/数据结构 历年试题分类精解.md",
+                "file": "数据结构/数据结构 期末精华讲义.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -272,8 +272,8 @@
   },
   "active": "225afe150075f597",
   "lastOpenFiles": [
-    "数据结构/数据结构 期末精华讲义.md",
     "数据结构/数据结构 历年试题分类精解.md",
+    "数据结构/数据结构 期末精华讲义.md",
     "数据结构/imgs/ds-solutions-2026/up45.png",
     "数据结构/imgs/ds-solutions-2026/shared.png",
     "数据结构/imgs/ds-solutions-2026/pop12.png",
