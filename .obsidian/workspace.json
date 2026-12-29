@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人工智能引论/人工智能引论-期末精华复习讲义.md",
+                "file": "人工智能引论/人工智能引论.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "人工智能引论-期末精华复习讲义"
+              "title": "人工智能引论"
             }
           },
           {
@@ -58,7 +58,8 @@
               "title": "人工智能引论_考前精简复习笔记"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -195,7 +196,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人工智能引论/人工智能引论-期末精华复习讲义.md",
+                "file": "人工智能引论/人工智能引论.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -270,10 +271,10 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "225afe150075f597",
+  "active": "3f10286a03f4c554",
   "lastOpenFiles": [
-    "人工智能引论/人工智能引论-期末精华复习讲义.bak-20261229-113303.md",
     "人工智能引论/人工智能引论-期末精华复习讲义.md",
+    "人工智能引论/人工智能引论-期末精华复习讲义.bak-20261229-113303.md",
     "人工智能引论/人工智能引论.md",
     "人工智能引论/人工智能引论-期末精华复习讲义.bak-20261229-113311.md",
     "人工智能引论/imgs/ch6-习题-图6.2-Q学习初始状态.png",
