@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "数据结构/数据结构 历年试题分类精解.md",
+                "file": "数据结构/数据结构 期末精华讲义.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "数据结构 历年试题分类精解"
+              "title": "数据结构 期末精华讲义"
             }
           },
           {
@@ -195,7 +195,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "数据结构/数据结构 历年试题分类精解.md",
+                "file": "数据结构/数据结构 期末精华讲义.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -272,11 +272,15 @@
   },
   "active": "225afe150075f597",
   "lastOpenFiles": [
+    "数据结构/数据结构 历年试题分类精解.md",
+    "人工智能引论/人工智能引论-期末精华复习讲义.bak-20261229-113303.md",
+    "数据结构/imgs/ds-final-bank-2024/ds-exam-2024A-page3.jpg",
+    "数据结构/imgs/ds-final-bank-2024/ds-exam-2024A-page2.jpg",
+    "数据结构/imgs/ds-final-bank-2024/ds-exam-2024A-page1.jpg",
     "数据结构/数据结构 期末模拟卷（含折叠解析）.md",
     "人工智能引论/人工智能引论-期末精华复习讲义.md",
     "人工智能引论/人工智能引论.md",
     "file:C:/Users/24431/Downloads/人工智能引论_考前精简复习笔记.md",
-    "人工智能引论/人工智能引论-期末精华复习讲义.bak-20261229-113303.md",
     "人工智能引论/人工智能引论-期末精华复习讲义.bak-20261229-113311.md",
     "人工智能引论/imgs/ch6-习题-图6.2-Q学习初始状态.png",
     "人工智能引论/imgs/ch4-习题-图4.1-训练误差与测试误差.png",
@@ -286,7 +290,6 @@
     "人工智能引论/imgs/ch2-习题-图2.2-因果图H.png",
     "人工智能引论/imgs/ch2-习题-图2.1-家庭关系图.png",
     "file:C:/Users/24431/Downloads/计算机科学与技术导论作业讲评.md",
-    "数据结构/数据结构 历年试题分类精解.md",
     "数据结构/数据结构 期末精华讲义.md",
     "数据结构/数据结构 期中突击清单.md",
     "数据结构/数据结构.md",
@@ -307,15 +310,11 @@
     "电力电子技术/电力电子技术实验 六选一复习清单.md",
     "电力电子技术/电力电子技术.md",
     "file:C:/Users/24431/Downloads/形策答题助手_25-26第二学期_v2.0测试/README.md",
-    "电力电子技术/imgs/实验六选一-TL082引脚.png",
-    "电力电子技术/imgs/实验六选一-同相原理.png",
-    "电力电子技术/imgs/实验六选一-同相布局.png",
     "数据结构/数据结构习题集.md",
     "大学物理（下）/大学物理B（下）期中突击清单.md",
     "计算机科学与技术导论/导论模拟卷A修订版.pdf",
     "file:D:/go-music-dl/README.md",
     "file:C:/Users/24431/Downloads/信号与系统复习课录音整理.md",
-    "file:C:/Users/24431/Downloads/信号与系统复习课_录音整理.md",
     "未命名.canvas",
     "大学物理（下）/大学物理（下）.md.tmp.2776.7c5267f11f0b",
     "大学物理（下）/大学物理（下）.md.tmp.2776.e92d8fbd2a27"
