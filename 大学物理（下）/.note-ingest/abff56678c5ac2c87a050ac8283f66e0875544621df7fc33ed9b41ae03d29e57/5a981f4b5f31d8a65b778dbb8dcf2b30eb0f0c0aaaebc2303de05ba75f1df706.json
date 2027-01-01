@@ -1,0 +1,2268 @@
+{
+  "schema": 1,
+  "target": "大学物理（下）.md",
+  "note_sha256": "4fc7a917d20d1b90b7f8c62125f06ac3e5ca2ab602fa1d0d62b4ebe3f9b6f130",
+  "sources": [
+    {
+      "name": "第4章-1振动.pdf",
+      "sha256": "0da05285eb309de951be62d14a2fac881865e7678e8fd9b6eb6c5e946f219966",
+      "locations": [
+        "p.1",
+        "p.2",
+        "p.3",
+        "p.4",
+        "p.5",
+        "p.6",
+        "p.7",
+        "p.8",
+        "p.9",
+        "p.10",
+        "p.11",
+        "p.12",
+        "p.13",
+        "p.14",
+        "p.15",
+        "p.16",
+        "p.17",
+        "p.18",
+        "p.19",
+        "p.20",
+        "p.21",
+        "p.22",
+        "p.23",
+        "p.24",
+        "p.25",
+        "p.26",
+        "p.27",
+        "p.28",
+        "p.29",
+        "p.30",
+        "p.31",
+        "p.32",
+        "p.33",
+        "p.34",
+        "p.35",
+        "p.36",
+        "p.37",
+        "p.38",
+        "p.39",
+        "p.40",
+        "p.41",
+        "p.42",
+        "p.43",
+        "p.44",
+        "p.45",
+        "p.46",
+        "p.47",
+        "p.48",
+        "p.49",
+        "p.50",
+        "p.51",
+        "p.52",
+        "p.53",
+        "p.54",
+        "p.55",
+        "p.56",
+        "p.57",
+        "p.58",
+        "p.59",
+        "p.60",
+        "p.61",
+        "p.62",
+        "p.63",
+        "p.64",
+        "p.65",
+        "p.66"
+      ]
+    },
+    {
+      "name": "第4章-2机械波.pdf",
+      "sha256": "fdff22d5f2ad8de36f57365bc0765c0e5583dff22e5cebeb94fc4417125f5449",
+      "locations": [
+        "p.1",
+        "p.2",
+        "p.3",
+        "p.4",
+        "p.5",
+        "p.6",
+        "p.7",
+        "p.8",
+        "p.9",
+        "p.10",
+        "p.11",
+        "p.12",
+        "p.13",
+        "p.14",
+        "p.15",
+        "p.16",
+        "p.17",
+        "p.18",
+        "p.19",
+        "p.20",
+        "p.21",
+        "p.22",
+        "p.23",
+        "p.24",
+        "p.25",
+        "p.26",
+        "p.27",
+        "p.28",
+        "p.29",
+        "p.30",
+        "p.31",
+        "p.32",
+        "p.33",
+        "p.34",
+        "p.35",
+        "p.36",
+        "p.37",
+        "p.38",
+        "p.39",
+        "p.40",
+        "p.41",
+        "p.42",
+        "p.43",
+        "p.44",
+        "p.45",
+        "p.46",
+        "p.47",
+        "p.48",
+        "p.49",
+        "p.50",
+        "p.51",
+        "p.52",
+        "p.53",
+        "p.54",
+        "p.55",
+        "p.56",
+        "p.57",
+        "p.58",
+        "p.59",
+        "p.60",
+        "p.61",
+        "p.62",
+        "p.63",
+        "p.64",
+        "p.65",
+        "p.66",
+        "p.67",
+        "p.68",
+        "p.69",
+        "p.70",
+        "p.71",
+        "p.72",
+        "p.73",
+        "p.74",
+        "p.75",
+        "p.76",
+        "p.77",
+        "p.78",
+        "p.79",
+        "p.80",
+        "p.81",
+        "p.82",
+        "p.83",
+        "p.84"
+      ]
+    },
+    {
+      "name": "第11章-几何光学.pdf",
+      "sha256": "938aa388b91f601d8c3c2650d59b45420d2c04f1dde406c30bddcdddf8c19dc2",
+      "locations": [
+        "p.1",
+        "p.2",
+        "p.3",
+        "p.4",
+        "p.5",
+        "p.6",
+        "p.7",
+        "p.8",
+        "p.9",
+        "p.10",
+        "p.11",
+        "p.12",
+        "p.13",
+        "p.14",
+        "p.15",
+        "p.16",
+        "p.17",
+        "p.18",
+        "p.19",
+        "p.20",
+        "p.21",
+        "p.22",
+        "p.23",
+        "p.24",
+        "p.25",
+        "p.26",
+        "p.27",
+        "p.28",
+        "p.29",
+        "p.30",
+        "p.31",
+        "p.32",
+        "p.33",
+        "p.34",
+        "p.35",
+        "p.36",
+        "p.37",
+        "p.38",
+        "p.39",
+        "p.40",
+        "p.41",
+        "p.42",
+        "p.43",
+        "p.44",
+        "p.45",
+        "p.46",
+        "p.47",
+        "p.48",
+        "p.49",
+        "p.50",
+        "p.51",
+        "p.52",
+        "p.53",
+        "p.54"
+      ]
+    },
+    {
+      "name": "第12章-1波动光学.pdf",
+      "sha256": "b345c509a4898bb43f9e04a244d736458c564cb9792052cc306291a9162b100a",
+      "locations": [
+        "p.1",
+        "p.2",
+        "p.3",
+        "p.4",
+        "p.5",
+        "p.6",
+        "p.7",
+        "p.8",
+        "p.9",
+        "p.10",
+        "p.11",
+        "p.12",
+        "p.13",
+        "p.14",
+        "p.15",
+        "p.16",
+        "p.17",
+        "p.18",
+        "p.19",
+        "p.20",
+        "p.21",
+        "p.22",
+        "p.23",
+        "p.24",
+        "p.25",
+        "p.26",
+        "p.27",
+        "p.28",
+        "p.29",
+        "p.30",
+        "p.31",
+        "p.32",
+        "p.33",
+        "p.34",
+        "p.35",
+        "p.36",
+        "p.37",
+        "p.38",
+        "p.39",
+        "p.40",
+        "p.41",
+        "p.42",
+        "p.43",
+        "p.44",
+        "p.45",
+        "p.46",
+        "p.47",
+        "p.48",
+        "p.49",
+        "p.50",
+        "p.51",
+        "p.52",
+        "p.53",
+        "p.54",
+        "p.55",
+        "p.56",
+        "p.57",
+        "p.58",
+        "p.59",
+        "p.60",
+        "p.61",
+        "p.62",
+        "p.63",
+        "p.64",
+        "p.65",
+        "p.66",
+        "p.67",
+        "p.68",
+        "p.69",
+        "p.70",
+        "p.71"
+      ]
+    },
+    {
+      "name": "第12章-2波动光学.pdf",
+      "sha256": "f27a6ee22867930cc145c28de266b4a121649709a3584cda51b91e9cca684fe4",
+      "locations": [
+        "p.1",
+        "p.2",
+        "p.3",
+        "p.4",
+        "p.5",
+        "p.6",
+        "p.7",
+        "p.8",
+        "p.9",
+        "p.10",
+        "p.11",
+        "p.12",
+        "p.13",
+        "p.14",
+        "p.15",
+        "p.16",
+        "p.17",
+        "p.18",
+        "p.19",
+        "p.20",
+        "p.21",
+        "p.22",
+        "p.23",
+        "p.24",
+        "p.25",
+        "p.26",
+        "p.27",
+        "p.28",
+        "p.29",
+        "p.30"
+      ]
+    }
+  ],
+  "points": [
+    {
+      "topic": "第4章-1振动 · 章节封面，无独立知识点",
+      "refs": [
+        "S1.1"
+      ],
+      "status": "ignored"
+    },
+    {
+      "topic": "第4章-1振动 · 机械振动和波动的关系",
+      "refs": [
+        "S1.2"
+      ],
+      "status": "included",
+      "section": "### 4-1 简谐运动",
+      "line_sha256": "5a9bd8318d8db1629bc01811bfcb9c6c99bc4c0e33f76f18297b3d075459bb89"
+    },
+    {
+      "topic": "第4章-1振动 · 线性恢复力和简谐运动的方程",
+      "refs": [
+        "S1.3",
+        "S1.4",
+        "S1.5"
+      ],
+      "status": "included",
+      "section": "#### 4-1-1 简谐运动的基本特征",
+      "line_sha256": "32c6dd07f4aba994f8b67b5c2257bb1bb26eb6e92f6f5a879ecafc0bd105aba5"
+    },
+    {
+      "topic": "第4章-1振动 · 牛顿第二定律标注核对",
+      "refs": [
+        "S1.4"
+      ],
+      "status": "included",
+      "section": "#### 4-1-1 简谐运动的基本特征",
+      "line_sha256": "a40578cd159161ce1d0cad72cadfe6c6104de7bae022394d710efd9efdfe1d7d"
+    },
+    {
+      "topic": "第4章-1振动 · 位移、速度和加速度的相位关系",
+      "refs": [
+        "S1.6",
+        "S1.9",
+        "S1.10"
+      ],
+      "status": "included",
+      "section": "#### 4-1-2 描述简谐运动的物理量",
+      "line_sha256": "d4899665b0fc49412d07441a03f65218222c665b32f743610f08b019bed40f72"
+    },
+    {
+      "topic": "第4章-1振动 · 振幅、初相位、固有周期与频率",
+      "refs": [
+        "S1.7",
+        "S1.8"
+      ],
+      "status": "included",
+      "section": "#### 4-1-2 描述简谐运动的物理量",
+      "line_sha256": "245b35ed855b3b6cb2975df5dd27553c760abc12639ea83dda8f70dfb3468d39"
+    },
+    {
+      "topic": "第4章-1振动 · 初始条件与象限",
+      "refs": [
+        "S1.11",
+        "S1.12"
+      ],
+      "status": "included",
+      "section": "#### 4-1-2 描述简谐运动的物理量",
+      "line_sha256": "9eb8a7fd92bd55f721f4b56767aaa20d005b1dc3c66427d0da9b39618a751d43"
+    },
+    {
+      "topic": "第4章-1振动 · 旋转矢量及其投影",
+      "refs": [
+        "S1.13",
+        "S1.14"
+      ],
+      "status": "included",
+      "section": "#### 4-1-3 简谐运动的旋转矢量表示法",
+      "line_sha256": "2693e8fdea6d8fbae57e2f632a28dfbca541d73790043c9a1091b6a595d1b208"
+    },
+    {
+      "topic": "第4章-1振动 · 例1 初相位和振动方程",
+      "refs": [
+        "S1.15",
+        "S1.16"
+      ],
+      "status": "included",
+      "section": "#### 4-1-3 简谐运动的旋转矢量表示法",
+      "line_sha256": "e01b87ee2cde8dff9f26ea1010c94ad4ac8559100df731a7ee1d685b5eee7dcb"
+    },
+    {
+      "topic": "第4章-1振动 · 例1 时刻运动状态与加速度验算",
+      "refs": [
+        "S1.17"
+      ],
+      "status": "included",
+      "section": "#### 4-1-3 简谐运动的旋转矢量表示法",
+      "line_sha256": "f183198f0922025a312e8bad2c78f12fe20f26cffc9aa679d345926b199f3c58",
+      "resolved": true
+    },
+    {
+      "topic": "第4章-1振动 · 例1 按方向求首次过零时间",
+      "refs": [
+        "S1.17",
+        "S1.18"
+      ],
+      "status": "included",
+      "section": "#### 4-1-3 简谐运动的旋转矢量表示法",
+      "line_sha256": "dfdbbdcf53053c378290ab76acae659b2d337fa3483fb298558339b7aabccec4"
+    },
+    {
+      "topic": "第4章-1振动 · 例2 反相的两个质点",
+      "refs": [
+        "S1.19",
+        "S1.20"
+      ],
+      "status": "included",
+      "section": "#### 4-1-3 简谐运动的旋转矢量表示法",
+      "line_sha256": "797dde1acd2bc9a0198a74ceb53d2a2318d94341eca79bfa7be371238ff20dca"
+    },
+    {
+      "topic": "第4章-1振动 · 例3 比重计的恢复力与周期",
+      "refs": [
+        "S1.21",
+        "S1.22"
+      ],
+      "status": "included",
+      "section": "#### 4-1-3 简谐运动的旋转矢量表示法",
+      "line_sha256": "51a5c10cc0a14b36e64203483268846513404b066ad9776f9028e80d7ccaf4e4"
+    },
+    {
+      "topic": "第4章-1振动 · 例4 正端点释放后的速度",
+      "refs": [
+        "S1.23",
+        "S1.24"
+      ],
+      "status": "included",
+      "section": "#### 4-1-3 简谐运动的旋转矢量表示法",
+      "line_sha256": "fc8e8671a1251675ac5f6eaf27abf3b6d69cf2af7df8a1e39c6e076319ed514e"
+    },
+    {
+      "topic": "第4章-1振动 · 简谐运动中动能与势能的转化及总能量",
+      "refs": [
+        "S1.25",
+        "S1.26",
+        "S1.27"
+      ],
+      "status": "included",
+      "section": "#### 4-1-4 简谐运动的能量",
+      "line_sha256": "7b09805ec33e4102cb823282e845c2bc670c7245aa0abf1c4c69c5838026d32c"
+    },
+    {
+      "topic": "第4章-1振动 · 例5 动能和势能等分位置",
+      "refs": [
+        "S1.28"
+      ],
+      "status": "included",
+      "section": "#### 4-1-4 简谐运动的能量",
+      "line_sha256": "9baed857a96e03e0eef7c8a94ec5ab9b48db05f0f0d9b295608c30ad0abd79fa"
+    },
+    {
+      "topic": "第4章-1振动 · 同向同频的振动合成及特例",
+      "refs": [
+        "S1.29",
+        "S1.30",
+        "S1.31"
+      ],
+      "status": "included",
+      "section": "#### 4-2-1 简谐运动的合成",
+      "line_sha256": "3fd168a5c1a9d80bfc03ed0af92d8004d3332ca50acb1ccc4255fc0210b26720"
+    },
+    {
+      "topic": "第4章-1振动 · 例6 由图线斜率求合振动",
+      "refs": [
+        "S1.32"
+      ],
+      "status": "included",
+      "section": "#### 4-2-1 简谐运动的合成",
+      "line_sha256": "e2a0b54dbe9f70df496f91059ced30a74b1e7c9e2dae770ff8b4ecee94a4b1db"
+    },
+    {
+      "topic": "第4章-1振动 · 近频振动、拍与包络",
+      "refs": [
+        "S1.33",
+        "S1.34",
+        "S1.35"
+      ],
+      "status": "included",
+      "section": "#### 4-2-1 简谐运动的合成",
+      "line_sha256": "e2443f0f37a55e20def24bb81649f3f4602c11078a7268b6cc78ac6c64e350a6"
+    },
+    {
+      "topic": "第4章-1振动 · 正交同频振动的轨迹与特例",
+      "refs": [
+        "S1.36",
+        "S1.37",
+        "S1.38",
+        "S1.39"
+      ],
+      "status": "included",
+      "section": "#### 4-2-1 简谐运动的合成",
+      "line_sha256": "2d219b36afcf427c8a4f67bb0c6cc0893ccf50df8a701ef70e2c8e9f68f8a862"
+    },
+    {
+      "topic": "第4章-1振动 · 反相时的斜率核对",
+      "refs": [
+        "S1.39"
+      ],
+      "status": "included",
+      "section": "#### 4-2-1 简谐运动的合成",
+      "line_sha256": "3c03664e91119e21ef68f46f73eb33d2a9f7439fcc30f7d36bf666ee4106e238"
+    },
+    {
+      "topic": "第4章-1振动 · 李萨如图形",
+      "refs": [
+        "S1.40"
+      ],
+      "status": "included",
+      "section": "#### 4-2-1 简谐运动的合成",
+      "line_sha256": "3c03664e91119e21ef68f46f73eb33d2a9f7439fcc30f7d36bf666ee4106e238"
+    },
+    {
+      "topic": "第4章-1振动 · 周期振动和傅里叶分解",
+      "refs": [
+        "S1.41",
+        "S1.42"
+      ],
+      "status": "included",
+      "section": "#### 4-2-2 简谐运动的分解",
+      "line_sha256": "bd7c2851ecda95349a97b6ccfc66a397308f6dc716cefa90bc0568053594da99"
+    },
+    {
+      "topic": "第4章-1振动 · 线性阻力与阻尼因子",
+      "refs": [
+        "S1.43",
+        "S1.44"
+      ],
+      "status": "included",
+      "section": "#### 4-3-1 阻尼振动",
+      "line_sha256": "b2e8c50a20f0d55edffa086b697953a23207de5f2bf092416cf4239e3f63aff8"
+    },
+    {
+      "topic": "第4章-1振动 · 欠阻尼、临界阻尼、过阻尼",
+      "refs": [
+        "S1.45",
+        "S1.46",
+        "S1.47"
+      ],
+      "status": "included",
+      "section": "#### 4-3-1 阻尼振动",
+      "line_sha256": "39bc6415e29de38bc2268c73033677838d898d9c5fd198c027841f8bbb16592e"
+    },
+    {
+      "topic": "第4章-1振动 · 驱动力、暂态和稳态的振幅与相位",
+      "refs": [
+        "S1.48",
+        "S1.49",
+        "S1.50"
+      ],
+      "status": "included",
+      "section": "#### 4-3-2 受迫振动和共振",
+      "line_sha256": "32f7bef2d7fbf5f83baa980dd1ea31321d89a47a0fc066550fbf13942ef95cfb"
+    },
+    {
+      "topic": "第4章-1振动 · 位移共振频率、共振振幅及阻尼的影响",
+      "refs": [
+        "S1.51",
+        "S1.52"
+      ],
+      "status": "included",
+      "section": "#### 4-3-2 受迫振动和共振",
+      "line_sha256": "8051acf209a452b832ecc420de0c610c95b97a424cadc96624a3e93210739d3e"
+    },
+    {
+      "topic": "第4章-1振动 · 速度共振与平均功率",
+      "refs": [
+        "S1.53"
+      ],
+      "status": "included",
+      "section": "#### 4-3-2 受迫振动和共振",
+      "line_sha256": "6dc61aa77cd95dca11da61a4f48e7633b214224536225661d6c27ab0d4e4f52f"
+    },
+    {
+      "topic": "第4章-1振动 · 桥梁扭转振动与模型适用范围",
+      "refs": [
+        "S1.54"
+      ],
+      "status": "included",
+      "section": "#### 4-3-2 受迫振动和共振",
+      "line_sha256": "5acb54990b4a813da05be06ba65d7edd05ba362da9406102b73f37012747058d"
+    },
+    {
+      "topic": "第4章-1振动 · 例7 振幅递减时间与阻尼因子",
+      "refs": [
+        "S1.55",
+        "S1.56"
+      ],
+      "status": "included",
+      "section": "#### 4-3-2 受迫振动和共振",
+      "line_sha256": "d86b3547df73ed7755ab7d58a2f31e3caffd16df156e261dd4b00801475a4cc1"
+    },
+    {
+      "topic": "第4章-1振动 · 线性和非线性方程",
+      "refs": [
+        "S1.57",
+        "S1.58"
+      ],
+      "status": "included",
+      "section": "#### 4-4-1 非线性振动",
+      "line_sha256": "0884f6a93925059317676e56ae0e73719ef6d0e007345c416258d06613253eb3"
+    },
+    {
+      "topic": "第4章-1振动 · 单摆的小角度近似和非线性修正",
+      "refs": [
+        "S1.59",
+        "S1.60"
+      ],
+      "status": "included",
+      "section": "#### 4-4-1 非线性振动",
+      "line_sha256": "0eb7850eaa59d06dc4132def8f1857e44bc59ad0ee61281194869f41d45ea246"
+    },
+    {
+      "topic": "第4章-1振动 · 相平面和自由小摆的相迹",
+      "refs": [
+        "S1.61",
+        "S1.62"
+      ],
+      "status": "included",
+      "section": "#### 4-4-1 非线性振动",
+      "line_sha256": "64ddd05c4b7c36fef10381d7a0fca5350255b13f42ff99e20a792288cbbce58e"
+    },
+    {
+      "topic": "第4章-1振动 · 阻尼摆和受迫摆的吸引子",
+      "refs": [
+        "S1.63",
+        "S1.64"
+      ],
+      "status": "included",
+      "section": "#### 4-4-1 非线性振动",
+      "line_sha256": "51454fe91a0efb1af4e8638e6ff8cb3e692d9a037289709fdb7dba09c96144cc"
+    },
+    {
+      "topic": "第4章-1振动 · 驱动强度和倍周期",
+      "refs": [
+        "S1.64",
+        "S1.65"
+      ],
+      "status": "included",
+      "section": "#### 4-4-2 混沌",
+      "line_sha256": "dbcfd83149c478c0d1bf7236f71bb68cf3c63287847b880cbdd01ff4034f8e76"
+    },
+    {
+      "topic": "第4章-1振动 · 混沌的定义与初值敏感性",
+      "refs": [
+        "S1.65",
+        "S1.66"
+      ],
+      "status": "included",
+      "section": "#### 4-4-2 混沌",
+      "line_sha256": "2fa9ac45fbbc6ff850fe64b6c594b6eb71d7ad6f21db261e3f251d84b96ad826"
+    },
+    {
+      "topic": "第4章-2机械波 · 机械波与电磁波",
+      "refs": [
+        "S2.1",
+        "S2.2",
+        "S2.3"
+      ],
+      "status": "included",
+      "section": "#### 4-5-1 机械波的产生条件",
+      "line_sha256": "5a69e73cb4fcda38dc75fb94b0d76600fff7c79180453b2168498d496d8b37ce"
+    },
+    {
+      "topic": "第4章-2机械波 · 波源与介质",
+      "refs": [
+        "S2.3",
+        "S2.4"
+      ],
+      "status": "included",
+      "section": "#### 4-5-1 机械波的产生条件",
+      "line_sha256": "5a69e73cb4fcda38dc75fb94b0d76600fff7c79180453b2168498d496d8b37ce"
+    },
+    {
+      "topic": "第4章-2机械波 · 横波与纵波",
+      "refs": [
+        "S2.4",
+        "S2.5"
+      ],
+      "status": "included",
+      "section": "#### 4-5-1 机械波的产生条件",
+      "line_sha256": "a5041441d04b25ce9dcb48b72fd1eaf6e1b10ea92c43d0572f34c4ceb657901b"
+    },
+    {
+      "topic": "第4章-2机械波 · 流体中的纵波",
+      "refs": [
+        "S2.5",
+        "S2.11"
+      ],
+      "status": "included",
+      "section": "#### 4-5-1 机械波的产生条件",
+      "line_sha256": "0e07f5359c53713957978cbc047b5ea07d9dd6634dffdf8b92b9c414f2730e55"
+    },
+    {
+      "topic": "第4章-2机械波 · 相位和能量的传递",
+      "refs": [
+        "S2.6"
+      ],
+      "status": "included",
+      "section": "#### 4-5-1 机械波的产生条件",
+      "line_sha256": "5a69e73cb4fcda38dc75fb94b0d76600fff7c79180453b2168498d496d8b37ce"
+    },
+    {
+      "topic": "第4章-2机械波 · 波线、波面和波前",
+      "refs": [
+        "S2.7"
+      ],
+      "status": "included",
+      "section": "#### 4-5-2 波动过程的描述",
+      "line_sha256": "7aeac57dde997ff969b08d37272459cf1fe0545604bbc3ac46e7779f574ed9b2"
+    },
+    {
+      "topic": "第4章-2机械波 · 波长和周期",
+      "refs": [
+        "S2.8",
+        "S2.9",
+        "S2.10"
+      ],
+      "status": "included",
+      "section": "#### 4-5-2 波动过程的描述",
+      "line_sha256": "cddd017485e9d1dbde3dd1e281110e313965eb83571e357fab7deaf1812f3d91"
+    },
+    {
+      "topic": "第4章-2机械波 · 介质决定波速",
+      "refs": [
+        "S2.11",
+        "S2.12"
+      ],
+      "status": "included",
+      "section": "#### 4-5-2 波动过程的描述",
+      "line_sha256": "cddd017485e9d1dbde3dd1e281110e313965eb83571e357fab7deaf1812f3d91"
+    },
+    {
+      "topic": "第4章-2机械波 · 流体声速",
+      "refs": [
+        "S2.11",
+        "S2.43"
+      ],
+      "status": "included",
+      "section": "#### 4-5-2 波动过程的描述",
+      "line_sha256": "77fc89cbb03db46d70297d678bece1ef5a2a7ddfb051177d65b418044a5d9513"
+    },
+    {
+      "topic": "第4章-2机械波 · 固体横波和杆中纵波",
+      "refs": [
+        "S2.12"
+      ],
+      "status": "included",
+      "section": "#### 4-5-2 波动过程的描述",
+      "line_sha256": "9cbf8a0e8012421faf36c75f26206f008befeb93ce5f22f5b2ee8ab4fa16ab4e"
+    },
+    {
+      "topic": "第4章-2机械波 · 弦的波速",
+      "refs": [
+        "S2.12"
+      ],
+      "status": "included",
+      "section": "#### 4-5-2 波动过程的描述",
+      "line_sha256": "760a8e6bb4d0249e707d46a286458dde241af621a4884c895c40570136c740bd"
+    },
+    {
+      "topic": "第4章-2机械波 · 例16-2 左行波的振动方向",
+      "refs": [
+        "S2.13",
+        "S2.14",
+        "S2.15"
+      ],
+      "status": "included",
+      "section": "#### 4-5-2 波动过程的描述",
+      "line_sha256": "c1225bd5b6616204f3908c0cc88c22254f58aca76394cf2f711ab54d00cec635"
+    },
+    {
+      "topic": "第4章-2机械波 · 例16-2 四分之一周期后的位移",
+      "refs": [
+        "S2.15"
+      ],
+      "status": "included",
+      "section": "#### 4-5-2 波动过程的描述",
+      "line_sha256": "c1225bd5b6616204f3908c0cc88c22254f58aca76394cf2f711ab54d00cec635"
+    },
+    {
+      "topic": "第4章-2机械波 · 从参考点的振动得到波函数",
+      "refs": [
+        "S2.16",
+        "S2.17",
+        "S2.18"
+      ],
+      "status": "included",
+      "section": "### 4-6 平面简谐波的波函数",
+      "line_sha256": "eeebb4d77c32909b095f81b5e1687450a089d2528f3890131f7b8a6f9021d5b0"
+    },
+    {
+      "topic": "第4章-2机械波 · 振动曲线与波形曲线",
+      "refs": [
+        "S2.19",
+        "S2.20"
+      ],
+      "status": "included",
+      "section": "### 4-6 平面简谐波的波函数",
+      "line_sha256": "2ddc39c3ec7a6b5b71a15beb9a6c4c0b35e999ae9cb7a873fe61e375ec453375"
+    },
+    {
+      "topic": "第4章-2机械波 · 相位与波形的移动",
+      "refs": [
+        "S2.21"
+      ],
+      "status": "included",
+      "section": "### 4-6 平面简谐波的波函数",
+      "line_sha256": "b9bd443551c246db727aec6f9c11da03d9e64ffdb42ac3939dce8c5b03faacc7"
+    },
+    {
+      "topic": "第4章-2机械波 · 一维波动方程",
+      "refs": [
+        "S2.22",
+        "S2.33"
+      ],
+      "status": "included",
+      "section": "#### 4-6-2 波动方程",
+      "line_sha256": "7afbc73bcb95e383058a41c13987ff5917f5408c0c7857fe0143f07106fb0abf"
+    },
+    {
+      "topic": "第4章-2机械波 · 仅蓝色空白背景，无教学内容",
+      "refs": [
+        "S2.23"
+      ],
+      "status": "ignored"
+    },
+    {
+      "topic": "第4章-2机械波 · 波数与波的方向",
+      "refs": [
+        "S2.24",
+        "S2.25",
+        "S2.26"
+      ],
+      "status": "included",
+      "section": "### 4-6 平面简谐波的波函数",
+      "line_sha256": "bf39f734c58f31cc3bcb14622c66993f18eb0eb547ca728e430018d8ca74d8ee"
+    },
+    {
+      "topic": "第4章-2机械波 · 时间延迟和初相",
+      "refs": [
+        "S2.27"
+      ],
+      "status": "included",
+      "section": "### 4-6 平面简谐波的波函数",
+      "line_sha256": "b9a07290761efc247abea669a41d0fd9aadc01c631585895596311283ed3aa37"
+    },
+    {
+      "topic": "第4章-2机械波 · 例1 波速与周期",
+      "refs": [
+        "S2.28"
+      ],
+      "status": "included",
+      "section": "### 4-6 平面简谐波的波函数",
+      "line_sha256": "2ba283abc0e12a3b1cbd195e599dcc905e6a52cb8a03de29aed0c804523a281f"
+    },
+    {
+      "topic": "第4章-2机械波 · 例1 通过原点求相位",
+      "refs": [
+        "S2.29",
+        "S2.30"
+      ],
+      "status": "included",
+      "section": "### 4-6 平面简谐波的波函数",
+      "line_sha256": "2eaabd7a0c280d0cb3599a243f4c3bf5e86a8cf31b6e811c58b2dd54e488ca88"
+    },
+    {
+      "topic": "第4章-2机械波 · 例1 以波峰为参考点",
+      "refs": [
+        "S2.30",
+        "S2.31"
+      ],
+      "status": "included",
+      "section": "### 4-6 平面简谐波的波函数",
+      "line_sha256": "b9a07290761efc247abea669a41d0fd9aadc01c631585895596311283ed3aa37"
+    },
+    {
+      "topic": "第4章-2机械波 · 例2 反射的传播路程",
+      "refs": [
+        "S2.32"
+      ],
+      "status": "included",
+      "section": "### 4-6 平面简谐波的波函数",
+      "line_sha256": "6ebd5c8b32f1fcbdd13435015328f08929818cff90d0ed7e8fba902c5a644bc2"
+    },
+    {
+      "topic": "第4章-2机械波 · 质元动能",
+      "refs": [
+        "S2.34",
+        "S2.35"
+      ],
+      "status": "included",
+      "section": "#### 4-6-3 波的能量",
+      "line_sha256": "b4cd9b913b3c98ecf7cb4e06516f916d7ae783bbec52614737a6af0e792b4100"
+    },
+    {
+      "topic": "第4章-2机械波 · 应变和弹性势能密度",
+      "refs": [
+        "S2.35",
+        "S2.36"
+      ],
+      "status": "included",
+      "section": "#### 4-6-3 波的能量",
+      "line_sha256": "0725076c9b59a695110799e52dba7d062c0dc2abd7791eb9437694d0bc4014b9"
+    },
+    {
+      "topic": "第4章-2机械波 · 行波中动能与弹性势能",
+      "refs": [
+        "S2.37"
+      ],
+      "status": "included",
+      "section": "#### 4-6-3 波的能量",
+      "line_sha256": "bd6498c144cd3bbb909ad70cfad121a41ac06353d606514c5a6c2de44d03969c"
+    },
+    {
+      "topic": "第4章-2机械波 · 平均能量密度",
+      "refs": [
+        "S2.38",
+        "S2.39"
+      ],
+      "status": "included",
+      "section": "#### 4-6-3 波的能量",
+      "line_sha256": "9db1f4746d2f83a90461900c3e060b6e81394fbb74fc770991deee917ca3551e"
+    },
+    {
+      "topic": "第4章-2机械波 · 平均能流与强度",
+      "refs": [
+        "S2.39",
+        "S2.40"
+      ],
+      "status": "included",
+      "section": "#### 4-6-3 波的能量",
+      "line_sha256": "128de0a5c0940bdda736a4998bd60871c9230b484dd05dfed492a24f1238930a"
+    },
+    {
+      "topic": "第4章-2机械波 · 例3 圆管能流",
+      "refs": [
+        "S2.41"
+      ],
+      "status": "included",
+      "section": "#### 4-6-3 波的能量",
+      "line_sha256": "75ab36f30c1f5959b1ce147964ddbf2b701cd365b70c513bf61f37e653176e0e"
+    },
+    {
+      "topic": "第4章-2机械波 · 可听声频率",
+      "refs": [
+        "S2.42"
+      ],
+      "status": "included",
+      "section": "#### 4-7-1 声波",
+      "line_sha256": "453c3c6ad6eaf950bcfea0d549a9fabd566d225294191f592f0d5d7bc2aaaaed"
+    },
+    {
+      "topic": "第4章-2机械波 · 理想气体声速",
+      "refs": [
+        "S2.43"
+      ],
+      "status": "included",
+      "section": "#### 4-7-1 声波",
+      "line_sha256": "336d746ea4277261a726a9c9aa39133011e03b788a9e31481e7a106a54bf35a8"
+    },
+    {
+      "topic": "第4章-2机械波 · 压强梯度与质元运动",
+      "refs": [
+        "S2.44",
+        "S2.45"
+      ],
+      "status": "included",
+      "section": "#### 4-7-1 声波",
+      "line_sha256": "1594fb4a4c123b5c3217e9834b6097e44ea06a61819c23bc1bc88a4558b27d2d"
+    },
+    {
+      "topic": "第4章-2机械波 · 声压与声阻抗",
+      "refs": [
+        "S2.45",
+        "S2.46"
+      ],
+      "status": "included",
+      "section": "#### 4-7-1 声波",
+      "line_sha256": "4b35ee3d8ceff809bb51e691977f8b1c2aae34b260368951b5e4408f13f858f2"
+    },
+    {
+      "topic": "第4章-2机械波 · 声强与声压",
+      "refs": [
+        "S2.47"
+      ],
+      "status": "included",
+      "section": "#### 4-7-1 声波",
+      "line_sha256": "2d4e8c303da393d986b8139f400f4bf9fed38335ada5af8de1722e24c25c0d08"
+    },
+    {
+      "topic": "第4章-2机械波 · 声强级和响度",
+      "refs": [
+        "S2.48"
+      ],
+      "status": "included",
+      "section": "#### 4-7-1 声波",
+      "line_sha256": "71949e107313a6f37bd3dc58f9407bf3278478aa619cc99493bb2b1852927877"
+    },
+    {
+      "topic": "第4章-2机械波 · 超声成像与探测",
+      "refs": [
+        "S2.49",
+        "S2.50"
+      ],
+      "status": "included",
+      "section": "#### 4-7-1 声波",
+      "line_sha256": "2fbc3c616a5e811857ab6e8d531ae3702cdb99d9209fd88b395cc8564bb9094e"
+    },
+    {
+      "topic": "第4章-2机械波 · 次声的特点和来源",
+      "refs": [
+        "S2.51"
+      ],
+      "status": "included",
+      "section": "#### 4-7-1 声波",
+      "line_sha256": "2fbc3c616a5e811857ab6e8d531ae3702cdb99d9209fd88b395cc8564bb9094e"
+    },
+    {
+      "topic": "第4章-2机械波 · 例4 声压峰值和位移振幅",
+      "refs": [
+        "S2.52"
+      ],
+      "status": "included",
+      "section": "#### 4-7-1 声波",
+      "line_sha256": "b1330463f7f6c2578bb04648017bb1437ee17f4cbb4f96249c3f4dd1a6ea08ed"
+    },
+    {
+      "topic": "第4章-2机械波 · 例5 两个独立声源的声强级",
+      "refs": [
+        "S2.53"
+      ],
+      "status": "included",
+      "section": "#### 4-7-1 声波",
+      "line_sha256": "ac273eef87545cbda596540f23c85772d3c5ea36d8b573d5329d191d60016f0e"
+    },
+    {
+      "topic": "第4章-2机械波 · 波传播的独立性与叠加原理",
+      "refs": [
+        "S2.54",
+        "S2.55"
+      ],
+      "status": "included",
+      "section": "#### 4-8-1 波的叠加原理",
+      "line_sha256": "d1a895697f39cfc3f216b982717c7aa9bffc2434e83174066d9f97e7cc731839"
+    },
+    {
+      "topic": "第4章-2机械波 · 稳定干涉条件",
+      "refs": [
+        "S2.56"
+      ],
+      "status": "included",
+      "section": "#### 4-8-2 波的干涉",
+      "line_sha256": "5a86ff4fe9c28c3a27db581ed52c1d21b95da61f7067905f3aa7e8ea952e559f"
+    },
+    {
+      "topic": "第4章-2机械波 · 到达相位差",
+      "refs": [
+        "S2.57",
+        "S2.58"
+      ],
+      "status": "included",
+      "section": "#### 4-8-2 波的干涉",
+      "line_sha256": "6c89d73003f374af4f147e084f10fb8f629752f092f9d8f74a7b03a00c24641d"
+    },
+    {
+      "topic": "第4章-2机械波 · 合振幅和强度",
+      "refs": [
+        "S2.58"
+      ],
+      "status": "included",
+      "section": "#### 4-8-2 波的干涉",
+      "line_sha256": "46d5d9f3a2e10e8dfadf7850ea51ef455432611af571cb56907b0ff6546b0e8a"
+    },
+    {
+      "topic": "第4章-2机械波 · 合相位投影校正",
+      "refs": [
+        "S2.58"
+      ],
+      "status": "included",
+      "section": "#### 4-8-2 波的干涉",
+      "line_sha256": "cfe5a61902cfa8b3cbf7be6703a1f01d4422fddc5b06e45f6e340215ae6c72f2"
+    },
+    {
+      "topic": "第4章-2机械波 · 例6 等幅反相相消",
+      "refs": [
+        "S2.59"
+      ],
+      "status": "included",
+      "section": "#### 4-8-2 波的干涉",
+      "line_sha256": "d861c42bec357c7cd3a85966b743bafa18385b9176f2ba18c2932a1fad189093"
+    },
+    {
+      "topic": "第4章-2机械波 · 例7 相邻静止点",
+      "refs": [
+        "S2.60",
+        "S2.61"
+      ],
+      "status": "included",
+      "section": "#### 4-8-2 波的干涉",
+      "line_sha256": "81a9c1705f357e15aae31665d690118d3e12c6cb972c6631efe62c575ea7008e"
+    },
+    {
+      "topic": "第4章-2机械波 · 驻波叠加",
+      "refs": [
+        "S2.62",
+        "S2.63",
+        "S2.64"
+      ],
+      "status": "included",
+      "section": "#### 4-8-3 驻波和半波损失",
+      "line_sha256": "4adc3676359c1ebec6f4cb6d337405ef878e209e94db7af861e959aa98e0c468"
+    },
+    {
+      "topic": "第4章-2机械波 · 波腹与波节",
+      "refs": [
+        "S2.65",
+        "S2.66"
+      ],
+      "status": "included",
+      "section": "#### 4-8-3 驻波和半波损失",
+      "line_sha256": "0c22a0b74d05a10eb709c1125731d4d3d2574ddf397d6f8659d19b8e5522f947"
+    },
+    {
+      "topic": "第4章-2机械波 · 相邻两段的相位",
+      "refs": [
+        "S2.67",
+        "S2.68"
+      ],
+      "status": "included",
+      "section": "#### 4-8-3 驻波和半波损失",
+      "line_sha256": "dbb23e8d4ac39cd40131ac84f2b45752b96dc79e282ab1b1ceab0ad043770a04"
+    },
+    {
+      "topic": "第4章-2机械波 · 位移反射相移",
+      "refs": [
+        "S2.69"
+      ],
+      "status": "included",
+      "section": "#### 4-8-3 驻波和半波损失",
+      "line_sha256": "37c0321105a9956001136d193f3849f8b388bc212ac7eec83b7a1bb35cabea19"
+    },
+    {
+      "topic": "第4章-2机械波 · 两端固定弦",
+      "refs": [
+        "S2.69"
+      ],
+      "status": "included",
+      "section": "#### 4-8-3 驻波和半波损失",
+      "line_sha256": "e39004f4fd69b70f7f2485cb5aff2fb9691da83485de2d0c8eb9d53b6a9ca442"
+    },
+    {
+      "topic": "第4章-2机械波 · 例8 以原点为波节求反向波",
+      "refs": [
+        "S2.70",
+        "S2.71"
+      ],
+      "status": "included",
+      "section": "#### 4-8-3 驻波和半波损失",
+      "line_sha256": "ff3e77985f553a511f494df3c782c62dda58b08229ccea01709ec34a82636238"
+    },
+    {
+      "topic": "第4章-2机械波 · 惠更斯原理与衍射",
+      "refs": [
+        "S2.72",
+        "S2.73"
+      ],
+      "status": "included",
+      "section": "#### 4-8-4 惠更斯原理　波的衍射现象",
+      "line_sha256": "9362ef52ba9b98a61667caaae9a4c45f676bb8a60b4288e36eca66113ff01cae"
+    },
+    {
+      "topic": "第4章-2机械波 · 反射角",
+      "refs": [
+        "S2.74"
+      ],
+      "status": "included",
+      "section": "#### 4-8-5 波的反射与折射",
+      "line_sha256": "658d3c090c650f04a048c4cb5a040bb62e3480866bf2cb260538f73398419605"
+    },
+    {
+      "topic": "第4章-2机械波 · 折射角",
+      "refs": [
+        "S2.75"
+      ],
+      "status": "included",
+      "section": "#### 4-8-5 波的反射与折射",
+      "line_sha256": "ebf674f08206821515e735f33efb492670e08d3d247c1c79c7dd04be892a6882"
+    },
+    {
+      "topic": "第4章-2机械波 · 多普勒效应的参考系与方向",
+      "refs": [
+        "S2.76",
+        "S2.77"
+      ],
+      "status": "included",
+      "section": "#### 4-9-1 多普勒效应",
+      "line_sha256": "74677770ed52ddeb2c0428fade8a422af6c9a489fc8dccc262a49d92bcb90970"
+    },
+    {
+      "topic": "第4章-2机械波 · 运动观察者和运动波源",
+      "refs": [
+        "S2.78",
+        "S2.79"
+      ],
+      "status": "included",
+      "section": "#### 4-9-1 多普勒效应",
+      "line_sha256": "74677770ed52ddeb2c0428fade8a422af6c9a489fc8dccc262a49d92bcb90970"
+    },
+    {
+      "topic": "第4章-2机械波 · 接收频率",
+      "refs": [
+        "S2.79",
+        "S2.80"
+      ],
+      "status": "included",
+      "section": "#### 4-9-1 多普勒效应",
+      "line_sha256": "40b707d11909905288412468db52158920c2e2b01cec05e7ae9eace74a0f1460"
+    },
+    {
+      "topic": "第4章-2机械波 · 例9 列车汽笛",
+      "refs": [
+        "S2.81",
+        "S2.82"
+      ],
+      "status": "included",
+      "section": "#### 4-9-1 多普勒效应",
+      "line_sha256": "e7db49180acb04be065c7b3dc9a717d8f3931094f602f47a7694d7aad14b3c11"
+    },
+    {
+      "topic": "第4章-2机械波 · 艏波与马赫锥",
+      "refs": [
+        "S2.83"
+      ],
+      "status": "included",
+      "section": "#### 4-9-2 艏波与马赫锥",
+      "line_sha256": "418f27105d652fc1f66ceb9033120edc6020dbe42af7fcb5d88348740a45ae83"
+    },
+    {
+      "topic": "第4章-2机械波 · 马赫数与锥角",
+      "refs": [
+        "S2.84"
+      ],
+      "status": "included",
+      "section": "#### 4-9-2 艏波与马赫锥",
+      "line_sha256": "9f9fba7e4309df034c7d65bcdd150cc94c3135516a1f6ab2ca8eb46af4e7211d"
+    },
+    {
+      "topic": "第11章-几何光学 · 章封面，无独立知识点",
+      "refs": [
+        "S3.1"
+      ],
+      "status": "ignored"
+    },
+    {
+      "topic": "第11章-几何光学 · 几何光学和直线传播",
+      "refs": [
+        "S3.2",
+        "S3.3"
+      ],
+      "status": "included",
+      "section": "#### 11-1-1 光的直线传播",
+      "line_sha256": "1073222072dcaf6c91006e2d8699a7b282856c464239efa428a1b62046d10029"
+    },
+    {
+      "topic": "第11章-几何光学 · 反射定律与漫反射",
+      "refs": [
+        "S3.4",
+        "S3.5"
+      ],
+      "status": "included",
+      "section": "#### 11-1-2 光的反射",
+      "line_sha256": "e7cbc97bdf5c56bb9d73e2b06a4841ef08f312b77e8f0893e29ca509ff72cd47"
+    },
+    {
+      "topic": "第11章-几何光学 · 折射率与介质中的波长",
+      "refs": [
+        "S3.6",
+        "S3.7",
+        "S3.8"
+      ],
+      "status": "included",
+      "section": "#### 11-1-3 光的折射",
+      "line_sha256": "2c3aef38909c0271af04127de609a1a0e3f604156e6c75fdd6d0b2134a043400"
+    },
+    {
+      "topic": "第11章-几何光学 · 光路可逆",
+      "refs": [
+        "S3.8"
+      ],
+      "status": "included",
+      "section": "#### 11-1-3 光的折射",
+      "line_sha256": "aa8bd83786ad56155c005ff9233ef9e4f9ed9535452af092cd6bbfbf504d89db"
+    },
+    {
+      "topic": "第11章-几何光学 · 全反射及临界角",
+      "refs": [
+        "S3.9"
+      ],
+      "status": "included",
+      "section": "#### 11-1-4 全反射",
+      "line_sha256": "3bc225a939216a4506095e90c556bc7e3d879776d0fae13711524b6e24c70123"
+    },
+    {
+      "topic": "第11章-几何光学 · 平面镜成像",
+      "refs": [
+        "S3.10",
+        "S3.11"
+      ],
+      "status": "included",
+      "section": "#### 11-2-1 平面反射成像",
+      "line_sha256": "7dd067e379e838986e2a8b8fc78d9c3d4f0795910d45a8a94d5a68c3ac271be6"
+    },
+    {
+      "topic": "第11章-几何光学 · 视深的推导与傍轴限制",
+      "refs": [
+        "S3.11",
+        "S3.12",
+        "S3.13"
+      ],
+      "status": "included",
+      "section": "#### 11-2-2 平面折射成像",
+      "line_sha256": "22320b0a9eed19143f5fc17d4ac09ef63a99baa72d89e557efb0b208a413f91d"
+    },
+    {
+      "topic": "第11章-几何光学 · 球面镜傍轴成像公式",
+      "refs": [
+        "S3.14",
+        "S3.15"
+      ],
+      "status": "included",
+      "section": "#### 11-3-1 球面反射的成像公式",
+      "line_sha256": "f56030f994e8ba2f0c7f773da8c26146dc58a0ba283b901ec3cf4b89bf06a780"
+    },
+    {
+      "topic": "第11章-几何光学 · 球面镜符号及焦距",
+      "refs": [
+        "S3.15",
+        "S3.16",
+        "S3.17",
+        "S3.18"
+      ],
+      "status": "included",
+      "section": "#### 11-3-1 球面反射的成像公式",
+      "line_sha256": "ea707bb0a427e43ca4e7955652210b87aa0fb3ed515c2f4850972f9c6a0baa21"
+    },
+    {
+      "topic": "第11章-几何光学 · 实物和虚物的判定",
+      "refs": [
+        "S3.16",
+        "S3.17"
+      ],
+      "status": "included",
+      "section": "#### 11-3-1 球面反射的成像公式",
+      "line_sha256": "b973c6fc434fd496c82ad43a2233a0defd1b5d4710c35004b1e912eafe7aeed9"
+    },
+    {
+      "topic": "第11章-几何光学 · 球面镜的三条作图光线",
+      "refs": [
+        "S3.19",
+        "S3.20"
+      ],
+      "status": "included",
+      "section": "#### 11-3-2 球面镜成像的作图法",
+      "line_sha256": "7ae5d0876e33b595a1a1125a143ae3f9f4f84ef6bf3d4f5f97f6fc095c5486ec"
+    },
+    {
+      "topic": "第11章-几何光学 · 球面镜横向放大率",
+      "refs": [
+        "S3.21"
+      ],
+      "status": "included",
+      "section": "#### 11-3-3 球面镜的横向放大率",
+      "line_sha256": "31f430fdd707cca9446f64611b9f340c07d4f597a5ac20dfa2cecd0e43af9855"
+    },
+    {
+      "topic": "第11章-几何光学 · 例1 凹面镜成像",
+      "refs": [
+        "S3.22"
+      ],
+      "status": "included",
+      "section": "#### 11-3-3 球面镜的横向放大率",
+      "line_sha256": "139e6f337b25c32d614bdd595a28067d7dc3cbd0a620551df13ecafbca23c0f9"
+    },
+    {
+      "topic": "第11章-几何光学 · 折射面成像的几何关系",
+      "refs": [
+        "S3.23",
+        "S3.24"
+      ],
+      "status": "included",
+      "section": "#### 11-3-4 球面折射成像",
+      "line_sha256": "df7538e4995b5266005516f2b0122fb60d76e89fe92b4fbfaf67791170338002"
+    },
+    {
+      "topic": "第11章-几何光学 · 单个球面折射与放大率",
+      "refs": [
+        "S3.24",
+        "S3.25"
+      ],
+      "status": "included",
+      "section": "#### 11-3-4 球面折射成像",
+      "line_sha256": "553ea52f59df823f36c3ac6f14a461795641200ef4557c736ed2e9f1ba6be080"
+    },
+    {
+      "topic": "第11章-几何光学 · 例2 球面逐次折射",
+      "refs": [
+        "S3.26",
+        "S3.27"
+      ],
+      "status": "included",
+      "section": "#### 11-3-4 球面折射成像",
+      "line_sha256": "d64f6ef86b45b8baeff9fc48a949dc0827ff1b25b00a41ec76f5f17cb42dff81"
+    },
+    {
+      "topic": "第11章-几何光学 · 第二面的物距符号核对",
+      "refs": [
+        "S3.27"
+      ],
+      "status": "included",
+      "section": "#### 11-3-4 球面折射成像",
+      "line_sha256": "58b9fb1a7dfee30eaa6ab1d6756275bec70750e0ccd60d93066cc00d6eca9564",
+      "resolved": true
+    },
+    {
+      "topic": "第11章-几何光学 · 薄透镜假设与两面成像",
+      "refs": [
+        "S3.28",
+        "S3.29",
+        "S3.30"
+      ],
+      "status": "included",
+      "section": "#### 11-4-1 薄透镜的成像公式",
+      "line_sha256": "78183b3675322bd1a2609b7bb5b59f450251331ed03523c65fec8d5d45910d3e"
+    },
+    {
+      "topic": "第11章-几何光学 · 磨镜公式及透镜的焦距",
+      "refs": [
+        "S3.31",
+        "S3.32",
+        "S3.33"
+      ],
+      "status": "included",
+      "section": "#### 11-4-1 薄透镜的成像公式",
+      "line_sha256": "7a29189fa08f6df7fb33cc8f44ab3ffc31d5accb5acfef2897d2448455dc08f9"
+    },
+    {
+      "topic": "第11章-几何光学 · 焦面和光焦度",
+      "refs": [
+        "S3.34"
+      ],
+      "status": "included",
+      "section": "#### 11-4-2 薄透镜焦点和焦距",
+      "line_sha256": "64224fd59209a85307a3099d31eea3943547445f716682fb78794fc23d4780a9"
+    },
+    {
+      "topic": "第11章-几何光学 · 透镜作图与成像性质",
+      "refs": [
+        "S3.35",
+        "S3.36",
+        "S3.37"
+      ],
+      "status": "included",
+      "section": "#### 11-4-3 薄透镜成像的作图法",
+      "line_sha256": "c37c9c04e880155741354cd005bb4bc5e8ceab5d89e578a70513d2fa3ac51bf4"
+    },
+    {
+      "topic": "第11章-几何光学 · 例3 两种物距的像",
+      "refs": [
+        "S3.38",
+        "S3.39"
+      ],
+      "status": "included",
+      "section": "#### 11-4-3 薄透镜成像的作图法",
+      "line_sha256": "100a790c88fa7885616d5c74a6baa700f2b11a7d7f4e85e1b2214d94d846210d"
+    },
+    {
+      "topic": "第11章-几何光学 · 照相机光圈与快门的等曝光组合",
+      "refs": [
+        "S3.40",
+        "S3.41",
+        "S3.42"
+      ],
+      "status": "included",
+      "section": "#### 11-5-1 照相机",
+      "line_sha256": "48773819b548fca927708fc1cc9f37eae316917b817839a032fc3cf58a62fcc2"
+    },
+    {
+      "topic": "第11章-几何光学 · 眼的调节及近视远视",
+      "refs": [
+        "S3.43",
+        "S3.44"
+      ],
+      "status": "included",
+      "section": "#### 11-5-2 眼睛",
+      "line_sha256": "845f640fcf430e164b5eb5345179a467168f81cb7ca59dc337a1a3a88531d413"
+    },
+    {
+      "topic": "第11章-几何光学 · 放大镜两种观察方式",
+      "refs": [
+        "S3.45",
+        "S3.46",
+        "S3.47"
+      ],
+      "status": "included",
+      "section": "#### 11-5-3 放大镜",
+      "line_sha256": "0ae5c32343859e305c5164a2488786a5ac10c801c588c59c89ad98135df54d4d"
+    },
+    {
+      "topic": "第11章-几何光学 · 显微镜两级放大",
+      "refs": [
+        "S3.48",
+        "S3.49",
+        "S3.50"
+      ],
+      "status": "included",
+      "section": "#### 11-5-4 显微镜",
+      "line_sha256": "69763330fd5f3767924b535104810b86a743cffe7afb20acb31a3c1d8c5d8320"
+    },
+    {
+      "topic": "第11章-几何光学 · 例4 显微镜倍率",
+      "refs": [
+        "S3.51"
+      ],
+      "status": "included",
+      "section": "#### 11-5-4 显微镜",
+      "line_sha256": "b80eec2913f2b6eef0729d8735f4577850d772c93abac62fe7c1d32ad165704e"
+    },
+    {
+      "topic": "第11章-几何光学 · 开普勒与伽利略望远镜",
+      "refs": [
+        "S3.52",
+        "S3.53",
+        "S3.54"
+      ],
+      "status": "included",
+      "section": "#### 11-5-5 望远镜",
+      "line_sha256": "4958385b48874774d1235f5e8cd97ff80b91678daf9210c0f5d681c20b3db852"
+    },
+    {
+      "topic": "第12章-1波动光学 · 章节封面仅含章号与标题，已由第 12 章标题体现",
+      "refs": [
+        "S4.1"
+      ],
+      "status": "ignored"
+    },
+    {
+      "topic": "第12章-1波动光学 · 微粒说、波动说与双缝的证据",
+      "refs": [
+        "S4.2",
+        "S4.3"
+      ],
+      "status": "included",
+      "section": "### 12-1 光的本性",
+      "line_sha256": "1f140c46ecd94b47fe99bc027c8280c8fbfbc99df624cf3304855439c72d1d96"
+    },
+    {
+      "topic": "第12章-1波动光学 · 光的电磁本性和可见光谱",
+      "refs": [
+        "S4.3",
+        "S4.4",
+        "S4.5"
+      ],
+      "status": "included",
+      "section": "### 12-1 光的本性",
+      "line_sha256": "84c1205f06ba3c80d52004d0a7cca17ee940ba2e9d8e241d0498464ef3407048"
+    },
+    {
+      "topic": "第12章-1波动光学 · 普通光源发光的间歇性与波列长度",
+      "refs": [
+        "S4.6",
+        "S4.7"
+      ],
+      "status": "included",
+      "section": "#### 12-2-1 普通光源的发光机制",
+      "line_sha256": "257326e3cd22ebc495ddbd56ce61a1dbb553a6082a519a05700739be1e78b4fd"
+    },
+    {
+      "topic": "第12章-1波动光学 · 发光随机性和相干条件",
+      "refs": [
+        "S4.7",
+        "S4.8"
+      ],
+      "status": "included",
+      "section": "#### 12-2-1 普通光源的发光机制",
+      "line_sha256": "03651e4bbf5e9c38bdc80648b32b544dfc4c05339041f8774c23ec4046f45ef9"
+    },
+    {
+      "topic": "第12章-1波动光学 · 杨氏双缝和相位差",
+      "refs": [
+        "S4.9",
+        "S4.10",
+        "S4.11"
+      ],
+      "status": "included",
+      "section": "#### 12-2-2 杨氏双缝实验",
+      "line_sha256": "2ca54455ff4832050e1d146b455ebf0952fab4be1d606c493c5286cae751bfc8"
+    },
+    {
+      "topic": "第12章-1波动光学 · 相长、相消及强度",
+      "refs": [
+        "S4.10",
+        "S4.11"
+      ],
+      "status": "included",
+      "section": "#### 12-2-2 杨氏双缝实验",
+      "line_sha256": "a7e22aef3dca4cc98992acc2f4f3ef4c0b3e2a14430ef9b81f6e5479d73d3b0a"
+    },
+    {
+      "topic": "第12章-1波动光学 · 远场双缝的路程差和亮暗位置",
+      "refs": [
+        "S4.12",
+        "S4.13",
+        "S4.14"
+      ],
+      "status": "included",
+      "section": "#### 12-2-2 杨氏双缝实验",
+      "line_sha256": "e492d84560449d6f0bba1d71bef94e26c59eefdb42261a36d1e75103d515065c"
+    },
+    {
+      "topic": "第12章-1波动光学 · 条纹间距和白光干涉",
+      "refs": [
+        "S4.14",
+        "S4.15"
+      ],
+      "status": "included",
+      "section": "#### 12-2-2 杨氏双缝实验",
+      "line_sha256": "6da677751f4789d33652e46d1dccd9a232b05351e56a3b5bf6dad3c771a53421"
+    },
+    {
+      "topic": "第12章-1波动光学 · 例 1 双缝条纹间距与波长",
+      "refs": [
+        "S4.16"
+      ],
+      "status": "included",
+      "section": "#### 12-2-2 杨氏双缝实验",
+      "line_sha256": "8c8c5b310a1e15b9c63723050cf6e6a1845feb848db44a2b373a44bf834c3daa"
+    },
+    {
+      "topic": "第12章-1波动光学 · 例 2 天线的加强方向",
+      "refs": [
+        "S4.17"
+      ],
+      "status": "included",
+      "section": "#### 12-2-2 杨氏双缝实验",
+      "line_sha256": "67199f227adc5392581a400789bc576d98788361e3a8f865932b19a1a08618fe"
+    },
+    {
+      "topic": "第12章-1波动光学 · 光程与介质波长",
+      "refs": [
+        "S4.18"
+      ],
+      "status": "included",
+      "section": "#### 12-2-3 光程",
+      "line_sha256": "fd6dd425e16eadd23080b1612f7619a00152fc4f890b375c2b2cb765eb7eb0a9"
+    },
+    {
+      "topic": "第12章-1波动光学 · 一般干涉条件和理想透镜",
+      "refs": [
+        "S4.19"
+      ],
+      "status": "included",
+      "section": "#### 12-2-3 光程",
+      "line_sha256": "460c192e90a47ef62475fdb8097ffe125f363e9165502b72e66f2d3370b0960e"
+    },
+    {
+      "topic": "第12章-1波动光学 · 例 3 双缝盖云母片",
+      "refs": [
+        "S4.20"
+      ],
+      "status": "included",
+      "section": "#### 12-2-3 光程",
+      "line_sha256": "8841a331d2ae2fc544ddb33b531e68d411c1b143665c7cd9e34b0628196fef87"
+    },
+    {
+      "topic": "第12章-1波动光学 · 平行薄膜反射光程差",
+      "refs": [
+        "S4.21",
+        "S4.22",
+        "S4.23"
+      ],
+      "status": "included",
+      "section": "#### 12-3-1 等倾干涉",
+      "line_sha256": "79de785429b18e135e07ba0a65d1f6d0aab30e78c67c0cae2846d1bc41d7e33d"
+    },
+    {
+      "topic": "第12章-1波动光学 · 半波损失与两束反射光的干涉",
+      "refs": [
+        "S4.23",
+        "S4.24"
+      ],
+      "status": "included",
+      "section": "#### 12-3-1 等倾干涉",
+      "line_sha256": "18974ac58d758b9c7e604e06403e502df6a7abe6be2f8ce649bdb7b5bb9ae782"
+    },
+    {
+      "topic": "第12章-1波动光学 · 等倾干涉与透射干涉",
+      "refs": [
+        "S4.24",
+        "S4.25"
+      ],
+      "status": "included",
+      "section": "#### 12-3-1 等倾干涉",
+      "line_sha256": "f63bb634dbe8b743b5e679b8716c8698ed8dcd4cee256bd19384164b33e02009"
+    },
+    {
+      "topic": "第12章-1波动光学 · 例 4 肥皂膜斜入射的膜厚和正入射波长复算",
+      "refs": [
+        "S4.26",
+        "S4.27"
+      ],
+      "status": "included",
+      "section": "#### 12-3-1 等倾干涉",
+      "line_sha256": "b6d027a61b468a075e2db43a3e913f28467551e63f37618d716fa5ef6f0a4c89"
+    },
+    {
+      "topic": "第12章-1波动光学 · 例 4 核对课件数值",
+      "refs": [
+        "S4.27"
+      ],
+      "status": "included",
+      "section": "#### 12-3-1 等倾干涉",
+      "line_sha256": "22934435f324e577997062f0e083559e80b3097c41ff59576cade6298301a946",
+      "resolved": true
+    },
+    {
+      "topic": "第12章-1波动光学 · 例 5 油膜同现两个反射极小的厚度",
+      "refs": [
+        "S4.28"
+      ],
+      "status": "included",
+      "section": "#### 12-3-1 等倾干涉",
+      "line_sha256": "66120ae9dc8eee8b40b0d7856baee0f25cf53865f957bcbf58c19d4a2bf0d983"
+    },
+    {
+      "topic": "第12章-1波动光学 · 增透膜厚度和反射抵消条件",
+      "refs": [
+        "S4.29"
+      ],
+      "status": "included",
+      "section": "#### 12-3-1 等倾干涉",
+      "line_sha256": "1dc41636439c909ecc3861f7ad65446bcf5b0fa6b2fc3e243f4485f5e7ae1fa4"
+    },
+    {
+      "topic": "第12章-1波动光学 · 等厚干涉与劈尖暗纹",
+      "refs": [
+        "S4.30",
+        "S4.31"
+      ],
+      "status": "included",
+      "section": "#### 12-3-2 等厚干涉",
+      "line_sha256": "ce8cf25358315b162a2dc35e8d600008e0c156a61f2532d75b3a82c220db0e84"
+    },
+    {
+      "topic": "第12章-1波动光学 · 劈尖条纹间距",
+      "refs": [
+        "S4.32"
+      ],
+      "status": "included",
+      "section": "#### 12-3-2 等厚干涉",
+      "line_sha256": "b9d7e5b00daf9098e7963ad278b68b6eb34ec5da30c16c22a9beafb6a45c46f3"
+    },
+    {
+      "topic": "第12章-1波动光学 · 例 6 玻璃劈尖折射率与角度指数核对",
+      "refs": [
+        "S4.33"
+      ],
+      "status": "included",
+      "section": "#### 12-3-2 等厚干涉",
+      "line_sha256": "216399f3448196b08726de1944bcc01859c21e5de3496b1f04b8db4da29af3f0",
+      "resolved": true
+    },
+    {
+      "topic": "第12章-1波动光学 · 牛顿环的厚度与半径公式",
+      "refs": [
+        "S4.34",
+        "S4.35"
+      ],
+      "status": "included",
+      "section": "#### 12-3-2 等厚干涉",
+      "line_sha256": "6d34dccd1cb9846d7098b55ed0878e34b16b318aba4e47a12038ed0cbe6a3ddb"
+    },
+    {
+      "topic": "第12章-1波动光学 · 牛顿环半径平方差",
+      "refs": [
+        "S4.35"
+      ],
+      "status": "included",
+      "section": "#### 12-3-2 等厚干涉",
+      "line_sha256": "f2cacbd26d74fa9f41c277474e7c0caca0925a0964b4ba487e610009026e34eb"
+    },
+    {
+      "topic": "第12章-1波动光学 · 迈克耳孙干涉仪原理与镜面位移",
+      "refs": [
+        "S4.36"
+      ],
+      "status": "included",
+      "section": "#### 12-3-3 迈克耳孙干涉仪",
+      "line_sha256": "289a7c9708cc11f78a3eb7cfdf077a1578003352c429e048d43b6d7d07b7de61"
+    },
+    {
+      "topic": "第12章-1波动光学 · 例 7 迈克耳孙干涉仪插片",
+      "refs": [
+        "S4.37"
+      ],
+      "status": "included",
+      "section": "#### 12-3-3 迈克耳孙干涉仪",
+      "line_sha256": "0755c90329b5f3b150f18bbc8504cb5206c629f5683efb656c3273a01c8963bb"
+    },
+    {
+      "topic": "第12章-1波动光学 · 菲涅耳与夫琅禾费衍射",
+      "refs": [
+        "S4.38",
+        "S4.39"
+      ],
+      "status": "included",
+      "section": "#### 12-4-1 光的衍射现象",
+      "line_sha256": "808b3f00d747dc33fe44c99054342115f7d6aa9fe65a3584e945625752152008"
+    },
+    {
+      "topic": "第12章-1波动光学 · 惠更斯-菲涅耳原理",
+      "refs": [
+        "S4.40"
+      ],
+      "status": "included",
+      "section": "#### 12-4-2 惠更斯-菲涅耳原理",
+      "line_sha256": "29887881121d034536c4483cb54596473908069a7e3fdee2786aa9b3c8c75540"
+    },
+    {
+      "topic": "第12章-1波动光学 · 单缝出射光程差与半波带",
+      "refs": [
+        "S4.41",
+        "S4.42",
+        "S4.43"
+      ],
+      "status": "included",
+      "section": "#### 12-4-3 夫琅禾费单缝衍射",
+      "line_sha256": "79b551270308a1185d357d490e47473cb9609fd36bd13c1b0d92df13e2d96243"
+    },
+    {
+      "topic": "第12章-1波动光学 · 偶数半波带对应暗纹及旁明纹近似",
+      "refs": [
+        "S4.44",
+        "S4.45"
+      ],
+      "status": "included",
+      "section": "#### 12-4-3 夫琅禾费单缝衍射",
+      "line_sha256": "dc2244cbd08d163c9c67ac067556abaf17801fa4c7e083c69b32f70ec0b92ab0"
+    },
+    {
+      "topic": "第12章-1波动光学 · 中央明纹全宽与缝宽的关系",
+      "refs": [
+        "S4.45",
+        "S4.46",
+        "S4.47"
+      ],
+      "status": "included",
+      "section": "#### 12-4-3 夫琅禾费单缝衍射",
+      "line_sha256": "74a40b507e4d58ce9e60123e51b2cfc0b0dea4e8cf3621f6f6cc586c2d7604ae"
+    },
+    {
+      "topic": "第12章-1波动光学 · 例 8 单缝中央明纹宽度",
+      "refs": [
+        "S4.48"
+      ],
+      "status": "included",
+      "section": "#### 12-4-3 夫琅禾费单缝衍射",
+      "line_sha256": "beffa0620040144a011ccba819aa52c96f65bb3afb8f6fd4c00e82914cd71d02"
+    },
+    {
+      "topic": "第12章-1波动光学 · 等相差振动矢量合成",
+      "refs": [
+        "S4.49",
+        "S4.50",
+        "S4.51"
+      ],
+      "status": "included",
+      "section": "#### 12-4-4 单缝衍射的光强分布",
+      "line_sha256": "c0cc2f5e3570a6327eee66c92c8001601be4ac747181ed2604a1a90ee4983133"
+    },
+    {
+      "topic": "第12章-1波动光学 · 单缝衍射强度的角分布",
+      "refs": [
+        "S4.51",
+        "S4.52"
+      ],
+      "status": "included",
+      "section": "#### 12-4-4 单缝衍射的光强分布",
+      "line_sha256": "1de5584513e55023bfe807d7347c6dbac3529c0844bacc3fdd6bce1db0b31d8c"
+    },
+    {
+      "topic": "第12章-1波动光学 · 例 9 旁明纹光强的近似与精确值",
+      "refs": [
+        "S4.53"
+      ],
+      "status": "included",
+      "section": "#### 12-4-4 单缝衍射的光强分布",
+      "line_sha256": "83e6fd28eccca4620e6dd3565bd7fcfb8894df4a7c9558980a61258d01d8f79b"
+    },
+    {
+      "topic": "第12章-1波动光学 · 圆孔衍射和艾里斑",
+      "refs": [
+        "S4.54",
+        "S4.55"
+      ],
+      "status": "included",
+      "section": "#### 12-4-5 圆孔衍射 光学仪器的分辨本领",
+      "line_sha256": "ab00ab28bed2ea6f61d613c1424cf3e9b1c18cc1877c1d6e6184cd00b077d598"
+    },
+    {
+      "topic": "第12章-1波动光学 · 瑞利判据和分辨限角",
+      "refs": [
+        "S4.56",
+        "S4.57",
+        "S4.58"
+      ],
+      "status": "included",
+      "section": "#### 12-4-5 圆孔衍射 光学仪器的分辨本领",
+      "line_sha256": "2cd5c0fef6464f5c428067ae0068947fc7906fe6c05a4c0f7e06ce6cf0ef9dfb"
+    },
+    {
+      "topic": "第12章-1波动光学 · 例 10 人眼分辨两根细丝",
+      "refs": [
+        "S4.59"
+      ],
+      "status": "included",
+      "section": "#### 12-4-5 圆孔衍射 光学仪器的分辨本领",
+      "line_sha256": "6982a71dd5951df7d080986b42f1b62ea1ec5a5005e123f0cc58bb972d1cdfa8"
+    },
+    {
+      "topic": "第12章-1波动光学 · 光栅常量、光栅方程和谱线间距",
+      "refs": [
+        "S4.60",
+        "S4.61"
+      ],
+      "status": "included",
+      "section": "#### 12-4-6 平面衍射光栅",
+      "line_sha256": "423234ff5e7626dbb81055ad34841e1b529d20ffc2c1c78480a9243b571d81c2"
+    },
+    {
+      "topic": "第12章-1波动光学 · 相邻主极大之间的暗纹和次极大",
+      "refs": [
+        "S4.62",
+        "S4.63"
+      ],
+      "status": "included",
+      "section": "#### 12-4-6 平面衍射光栅",
+      "line_sha256": "4d2eba520d40d01d556c190d1ab2a25fbed0358e2e12581fe28cf02200a15dc7"
+    },
+    {
+      "topic": "第12章-1波动光学 · 单缝包络与光栅缺级",
+      "refs": [
+        "S4.64",
+        "S4.65",
+        "S4.66"
+      ],
+      "status": "included",
+      "section": "#### 12-4-7 光栅衍射光谱的光强分布",
+      "line_sha256": "6fa5504154e5914d7cb03928b85a19acea52000384e44d1f41a5cc23e208ff1a"
+    },
+    {
+      "topic": "第12章-1波动光学 · 例 11 同级谱线间距",
+      "refs": [
+        "S4.67"
+      ],
+      "status": "included",
+      "section": "#### 12-4-7 光栅衍射光谱的光强分布",
+      "line_sha256": "97c682077765e29b312a26092141874b86c6491b376b4e656df764caa0b68d2b"
+    },
+    {
+      "topic": "第12章-1波动光学 · 例 12 光栅常量、最小缝宽和可见级次",
+      "refs": [
+        "S4.68"
+      ],
+      "status": "included",
+      "section": "#### 12-4-7 光栅衍射光谱的光强分布",
+      "line_sha256": "967b73213107a812799c422bba1e06ed4f26597a0103821aa8b47936cfd8ed5b"
+    },
+    {
+      "topic": "第12章-1波动光学 · X 射线与劳厄斑",
+      "refs": [
+        "S4.69",
+        "S4.70"
+      ],
+      "status": "included",
+      "section": "#### 12-4-8 X 射线衍射",
+      "line_sha256": "0682783d875073b28f92426496d94a243484096761af30b11f01d03415211e0f"
+    },
+    {
+      "topic": "第12章-1波动光学 · 布拉格方程的角度约定",
+      "refs": [
+        "S4.71"
+      ],
+      "status": "included",
+      "section": "#### 12-4-8 X 射线衍射",
+      "line_sha256": "eaaeeaf16bf44eeb78d3d26555f6a687de3cb7c0fb25ac37313e3a3d6a9e350e"
+    },
+    {
+      "topic": "第12章-2波动光学 · 光的横波性与光振动",
+      "refs": [
+        "S5.1",
+        "S5.2",
+        "S5.3"
+      ],
+      "status": "included",
+      "section": "#### 12-5-1 自然光与偏振光",
+      "line_sha256": "3b57a5606f328062c2109840e34670e280df342b5a3ee63a13ca7e3716e69fb3"
+    },
+    {
+      "topic": "第12章-2波动光学 · 自然光、线偏振与部分偏振",
+      "refs": [
+        "S5.2",
+        "S5.3"
+      ],
+      "status": "included",
+      "section": "#### 12-5-1 自然光与偏振光",
+      "line_sha256": "c80044d99546c1360169ebc494eb261ba29ec22de1425a712e7cae92d3db0fa3"
+    },
+    {
+      "topic": "第12章-2波动光学 · 起偏与检偏",
+      "refs": [
+        "S5.4",
+        "S5.5"
+      ],
+      "status": "included",
+      "section": "#### 12-5-2 偏振片 马吕斯定律",
+      "line_sha256": "abeb3b27216656f48498eaa2332495144bfd8a4c0858c32f1ed39b1754b93154"
+    },
+    {
+      "topic": "第12章-2波动光学 · 马吕斯定律及多片透射",
+      "refs": [
+        "S5.5",
+        "S5.6",
+        "S5.7"
+      ],
+      "status": "included",
+      "section": "#### 12-5-2 偏振片 马吕斯定律",
+      "line_sha256": "d0633b5046d9204e2a80b0366a6deddef83c7289b7f6d843c2733e4df3d212e8"
+    },
+    {
+      "topic": "第12章-2波动光学 · 例13 混合光的成分",
+      "refs": [
+        "S5.8",
+        "S5.9"
+      ],
+      "status": "included",
+      "section": "#### 12-5-2 偏振片 马吕斯定律",
+      "line_sha256": "5f5edda20a14319b8ce14ebc5f994c28c8f1d85e2b1d3b1f7ffc26e0f47e625b"
+    },
+    {
+      "topic": "第12章-2波动光学 · 布儒斯特定律",
+      "refs": [
+        "S5.10",
+        "S5.11"
+      ],
+      "status": "included",
+      "section": "#### 12-5-3 反射光、折射光及散射光的偏振性",
+      "line_sha256": "891c1b50485c6d9679391066b638c340531c0849e86af8b5cf943ee07c2a24e6"
+    },
+    {
+      "topic": "第12章-2波动光学 · 玻璃片堆与防眩光",
+      "refs": [
+        "S5.12",
+        "S5.13"
+      ],
+      "status": "included",
+      "section": "#### 12-5-3 反射光、折射光及散射光的偏振性",
+      "line_sha256": "016866922c094d3ab249efa87ce95e4f47913c1ceebffd686dc931b0d23efe34"
+    },
+    {
+      "topic": "第12章-2波动光学 · 散射光的偏振性",
+      "refs": [
+        "S5.14"
+      ],
+      "status": "included",
+      "section": "#### 12-5-3 反射光、折射光及散射光的偏振性",
+      "line_sha256": "c8a87c2e92a6562a7d507ce8a1e5c3eafb1f60f63f304975c661fc031e957cf2"
+    },
+    {
+      "topic": "第12章-2波动光学 · 双折射、光轴与晶体种类",
+      "refs": [
+        "S5.15",
+        "S5.16"
+      ],
+      "status": "included",
+      "section": "#### 12-6-1 光在晶体中的双折射",
+      "line_sha256": "1444fd834dc90da50ff497138b2cfbf65b49865c1bca56c47fc36097a8509615"
+    },
+    {
+      "topic": "第12章-2波动光学 · 寻常与非常光的区别",
+      "refs": [
+        "S5.16",
+        "S5.17"
+      ],
+      "status": "included",
+      "section": "#### 12-6-1 光在晶体中的双折射",
+      "line_sha256": "4bfbbcfa5578636d13d52869fb83e29a0bd7f4a2a81868c86f28d1a899046f73"
+    },
+    {
+      "topic": "第12章-2波动光学 · 正负晶体和主折射率",
+      "refs": [
+        "S5.17",
+        "S5.18"
+      ],
+      "status": "included",
+      "section": "#### 12-6-1 光在晶体中的双折射",
+      "line_sha256": "8b2c85b87cf42035daabadd78d5ff26ad859e9ead14968f9289d2cc00e7b0450"
+    },
+    {
+      "topic": "第12章-2波动光学 · 主平面与惠更斯作图",
+      "refs": [
+        "S5.19",
+        "S5.20"
+      ],
+      "status": "included",
+      "section": "#### 12-6-1 光在晶体中的双折射",
+      "line_sha256": "b3136156a84dce807590dfe35abb3dd1b7426cead39a82a5af6ad32020915b85"
+    },
+    {
+      "topic": "第12章-2波动光学 · 椭圆、圆和线偏振的关系",
+      "refs": [
+        "S5.21"
+      ],
+      "status": "included",
+      "section": "#### 12-6-2 椭圆偏振光和圆偏振光 波片",
+      "line_sha256": "b07e46cf19120983225b8b4cd4dc6432ac7b7593405b7da28e38b212f0e15c74"
+    },
+    {
+      "topic": "第12章-2波动光学 · 晶片引起的相位延迟",
+      "refs": [
+        "S5.22"
+      ],
+      "status": "included",
+      "section": "#### 12-6-2 椭圆偏振光和圆偏振光 波片",
+      "line_sha256": "c82d229d7965ad2d3f72394088d9a64a08234ae8275306175e90e62aa3e17fce"
+    },
+    {
+      "topic": "第12章-2波动光学 · 四分之一波片及适用条件",
+      "refs": [
+        "S5.22",
+        "S5.23"
+      ],
+      "status": "included",
+      "section": "#### 12-6-2 椭圆偏振光和圆偏振光 波片",
+      "line_sha256": "a9f16f568499b202b3334f4d5788bfdce21be95db73f82eb932021e7cbe5d2ce"
+    },
+    {
+      "topic": "第12章-2波动光学 · 半波片与转角",
+      "refs": [
+        "S5.23",
+        "S5.24"
+      ],
+      "status": "included",
+      "section": "#### 12-6-2 椭圆偏振光和圆偏振光 波片",
+      "line_sha256": "894cf8a8520a3b4f9f74eee45c6654c037173d89019a8a12c8bf16fd4fab6f14"
+    },
+    {
+      "topic": "第12章-2波动光学 · 用课件数据补算石英片厚度",
+      "refs": [
+        "S5.18",
+        "S5.22",
+        "S5.23",
+        "S5.24"
+      ],
+      "status": "included",
+      "section": "#### 12-6-2 椭圆偏振光和圆偏振光 波片",
+      "line_sha256": "51eaa3728b1aed08968fe9e4c51f4871ece7ad5a9eb195e27a8c8e65786b7d0a"
+    },
+    {
+      "topic": "第12章-2波动光学 · 正交偏振片间的晶片干涉",
+      "refs": [
+        "S5.25",
+        "S5.26"
+      ],
+      "status": "included",
+      "section": "#### 12-6-3 偏振光的干涉",
+      "line_sha256": "7a5b3ce90f1b14001b53cf068e644644499812b2a03176b74bbb07cab944d5b9"
+    },
+    {
+      "topic": "第12章-2波动光学 · 色偏振的成因",
+      "refs": [
+        "S5.26"
+      ],
+      "status": "included",
+      "section": "#### 12-6-3 偏振光的干涉",
+      "line_sha256": "0a07535ccb849bb63feaa4b5e495fde3e47c52853a7a3d2cbf18c672fb640388"
+    },
+    {
+      "topic": "第12章-2波动光学 · 光弹效应",
+      "refs": [
+        "S5.27"
+      ],
+      "status": "included",
+      "section": "#### 12-6-4 光弹效应与旋光现象",
+      "line_sha256": "959d96477a07521d2abcfb1e05c6627022ffe388db90b4be86ce37c4429d1b0b"
+    },
+    {
+      "topic": "第12章-2波动光学 · 右旋左旋与旋光度",
+      "refs": [
+        "S5.28",
+        "S5.29"
+      ],
+      "status": "included",
+      "section": "#### 12-6-4 光弹效应与旋光现象",
+      "line_sha256": "bf8360f408c087591804777de475729e2879b49141c9cf16eb7713630a5dbb1a"
+    },
+    {
+      "topic": "第12章-2波动光学 · 法拉第磁旋效应",
+      "refs": [
+        "S5.30"
+      ],
+      "status": "included",
+      "section": "#### 12-6-4 光弹效应与旋光现象",
+      "line_sha256": "70ea82e3a7cdc9253574ad1b11abda5d5879dd85107a1db2377026447d8d9df7"
+    }
+  ],
+  "id": "5a981f4b5f31d8a65b778dbb8dcf2b30eb0f0c0aaaebc2303de05ba75f1df706",
+  "recorded_at": "2027-01-01T16:01:08.416743+00:00",
+  "version": "2.1.0-beta.1"
+}
