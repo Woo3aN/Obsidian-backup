@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "离散数学/离散数学.md",
+                "file": "大学物理（下）/大学物理（下）.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "离散数学"
+              "title": "大学物理（下）"
             }
           },
           {
@@ -195,7 +195,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "离散数学/离散数学.md",
+                "file": "大学物理（下）/大学物理（下）.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -272,9 +272,10 @@
   },
   "active": "225afe150075f597",
   "lastOpenFiles": [
+    "大学物理（下）/大学物理B（下）期中突击清单.md",
+    "离散数学/离散数学.md",
     "电力电子技术/电力电子技术.md",
     "大学物理（下）/大学物理（下）.md",
-    "大学物理（下）/大学物理B（下）期中突击清单.md",
     "大学物理（下）/大学物理（下）下半学期精简版.md",
     "大学物理（下）/imgs/ch4-8-驻波.jpg",
     "大学物理（下）/imgs/ch4-6-两时刻波形.jpg",
@@ -289,7 +290,6 @@
     "毛概/毛概课后思考题15题参考答案.md",
     "毛概/~$课后思考题15题参考答案.docx",
     "具身智能/Zotero Notes/OpenVLA - An Open-Source Vision-Language-Action Model.md",
-    "离散数学/离散数学.md",
     "数据结构/数据结构 期末精华讲义.md",
     "毛概/毛概课后思考题15题参考答案.docx",
     "毛概",
