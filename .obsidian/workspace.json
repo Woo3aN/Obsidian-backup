@@ -15,7 +15,10 @@
               "state": {
                 "file": "大学物理（下）/大学物理（下）.md",
                 "mode": "preview",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "大学物理（下）"
