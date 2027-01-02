@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "大学物理（下）/大学物理（下）.md",
+                "file": "离散数学/离散数学.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "大学物理（下）"
+              "title": "离散数学"
             }
           },
           {
@@ -195,7 +195,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "大学物理（下）/大学物理（下）.md",
+                "file": "离散数学/离散数学.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -272,8 +272,9 @@
   },
   "active": "225afe150075f597",
   "lastOpenFiles": [
-    "大学物理（下）/大学物理B（下）期中突击清单.md",
+    "电力电子技术/电力电子技术.md",
     "大学物理（下）/大学物理（下）.md",
+    "大学物理（下）/大学物理B（下）期中突击清单.md",
     "大学物理（下）/大学物理（下）下半学期精简版.md",
     "大学物理（下）/imgs/ch4-8-驻波.jpg",
     "大学物理（下）/imgs/ch4-6-两时刻波形.jpg",
@@ -317,7 +318,6 @@
     "信号与系统/信号与系统 期末公式表（习题19增补版）.pdf",
     "信号与系统/信号与系统.md",
     "电力电子技术/电力电子技术实验 六选一复习清单.md",
-    "电力电子技术/电力电子技术.md",
     "未命名.canvas"
   ]
 }
